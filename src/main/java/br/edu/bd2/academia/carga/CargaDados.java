@@ -182,23 +182,30 @@ public class CargaDados {
     private void recarregarReferencias() {
         for (int i = 0; i < unidades.size(); i++) {
             unidades.set(i, em.getReference(Unidade.class,
-                    unidades.get(i).getId()));
+                    idDe(unidades.get(i))));
             List<Funcionario> cons = consultoresPorUnidade.get(i);
             for (int j = 0; j < cons.size(); j++) {
                 cons.set(j, em.getReference(Funcionario.class,
-                        cons.get(j).getId()));
+                        idDe(cons.get(j))));
             }
         }
         for (int i = 0; i < planos.size(); i++) {
-            Plano antigo = planos.get(i);
-            Plano ref = em.find(Plano.class, antigo.getId());
+            Plano ref = em.find(Plano.class, idDe(planos.get(i)));
             planos.set(i, ref);
         }
         for (int i = 0; i < servicos.size(); i++) {
             servicos.set(i, em.getReference(ServicoAdicional.class,
-                    servicos.get(i).getId()));
-
+                    idDe(servicos.get(i))));
         }
+    }
+
+    /**
+     * Lê o id sem inicializar o objeto: após o primeiro em.clear() as listas guardam
+     * proxies desvinculados, e chamar getId() neles lança LazyInitializationException.
+     */
+    private Long idDe(Object entidade) {
+        return (Long) em.getEntityManagerFactory().getPersistenceUnitUtil()
+                .getIdentifier(entidade);
     }
 
 
