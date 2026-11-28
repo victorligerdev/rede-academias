@@ -26,7 +26,6 @@ import javax.persistence.PrimaryKeyJoinColumn;
 
 import javax.persistence.Table;
 
-/** Cliente da rede (o "cliente" do fato Matrícula/Pagamento). */
 @Entity
 @Table(name = "aluno")
 @PrimaryKeyJoinColumn(name = "pessoa_id")

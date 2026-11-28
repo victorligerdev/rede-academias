@@ -32,19 +32,9 @@ import br.edu.bd2.academia.model.enums.StatusPagamento;
 import br.edu.bd2.academia.model.Unidade;
 
 /**
- * Gera dados realistas para a rede de academias "Vértice":
- * - 5 unidades (RN, PB, PE), 35 funcionários
- * - 10 modalidades, 5 categorias, 100 planos (5 categorias x 5 pacotes x 4
- * periodicidades)
- * - 5 serviços adicionais
- * - alunos suficientes para passar de 2.000 matrículas (mínimo 200 alunos)
- * - matrículas de 01/11/2024 até a data de referência (2 anos), com
- * renovações,
- *    cancelamentos, sazonalidade (pico em janeiro/março, queda em dezembro)
- * e parcelas.
- *
- * A semente do Random é fixa: toda execução gera exatamente os mesmos dados,
- * o que facilita comparar resultados entre os integrantes da equipe.
+ * Gera dados sintéticos com semente fixa para comparar resultados entre execuções.
+ * O histórico cobre cerca de dois anos e inclui renovações, cancelamentos e parcelas.
+ * A distribuição sazonal concentra matrículas em janeiro e março e reduz o volume em dezembro.
  */
 public class CargaDados {
 
@@ -404,8 +394,7 @@ public class CargaDados {
         LocalDate inicio = a.getDataCadastro();
         Plano plano = sortearPlano(a);
         while (!inicio.isAfter(DATA_REFERENCIA)) {
-            // 8% das matrículas acontecem em outra unidade (aluno Premium ou
-            // mudança)
+            // Simula matrículas fora da unidade habitual, inclusive por mudança de unidade.
             int u = rnd.nextDouble() < 0.92 ? unidadeCasa :
                     rnd.nextInt(unidades.size());
             Matricula m = criarMatricula(a, plano, u, inicio);

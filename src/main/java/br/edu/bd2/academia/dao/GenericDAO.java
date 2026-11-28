@@ -12,15 +12,7 @@ import javax.persistence.criteria.CriteriaBuilder;
 
 import javax.persistence.criteria.CriteriaQuery;
 
-/**
- * DAO genérico com o CRUD básico para qualquer entidade.
- *
- * T = tipo da entidade (Aluno, Plano...)
- * ID = tipo da chave primária (Long)
- *
- * Toda operação de escrita roda dentro de uma transação: se der erro,
- * faz rollback e relança a exceção.
- */
+/** Cada operação de escrita abre uma transação. Em caso de erro, reverte a transação se estiver ativa. */
 public class GenericDAO<T, ID> {
 
     protected final EntityManager em;

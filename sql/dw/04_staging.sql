@@ -1,7 +1,5 @@
 -- =============================================================================
--- Área de STAGING: cópia temporária dos dados extraídos do OLTP, onde a
--- limpeza e a padronização acontecem antes da carga no DW.
--- As tabelas stg.* são esvaziadas a cada execução (TRUNCATE na extração).
+-- As tabelas de extração são esvaziadas a cada ETL. O controle de execuções e o log persistem.
 -- =============================================================================
 SET client_encoding = 'UTF8';   -- arquivos salvos em UTF-8 (evita acentos quebrados no Windows)
 SET client_min_messages = warning;

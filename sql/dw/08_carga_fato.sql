@@ -1,10 +1,7 @@
 -- =============================================================================
--- CARGA DA FATO (incremental)
---   * matrículas novas: troca as chaves do OLTP pelas chaves substitutas;
---   * matrículas que mudaram de status: atualiza a linha já existente;
---   * serviços contratados: tabela ponte.
--- Busca da versão do aluno (SCD 2): a versão vigente na data da matrícula;
--- se não houver (matrícula registrada antes do cadastro), usa a versão atual.
+-- Carga incremental da fato: uma linha por matrícula, com serviços em tabela ponte.
+-- A chave do aluno aponta para a versão vigente na data da matrícula ou, se nenhuma cobrir a data,
+-- para a versão atual.
 -- =============================================================================
 SET client_encoding = 'UTF8';   -- arquivos salvos em UTF-8 (evita acentos quebrados no Windows)
 CREATE OR REPLACE PROCEDURE stg.carregar_fato()
@@ -17,7 +14,7 @@ BEGIN
         CALL stg.gerar_dim_tempo(v_min, v_max);
     END IF;
 
-    -- 1) matrículas já carregadas cujo status (e valores) mudou no OLTP
+    -- Atualiza status e valores nas matrículas já carregadas que chegaram à staging.
     UPDATE dw.fato_matricula f
        SET status = m.status,
            desconto = m.desconto,

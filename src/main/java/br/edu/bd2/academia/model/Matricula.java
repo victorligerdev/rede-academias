@@ -60,9 +60,7 @@ public class Matricula {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    /* Todos os @ManyToOne são LAZY: o padrão do JPA (EAGER) faria um SELECT extra
-       por associação em cada listagem de matrículas (problema N+1). Quando a tela
-       precisa dos dados, usamos JOIN FETCH na consulta. */
+    /* As associações são LAZY. As listagens que precisam dos dados usam JOIN FETCH para evitar N+1. */
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "aluno_id")
     private Aluno aluno;
