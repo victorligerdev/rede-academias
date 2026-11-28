@@ -43,10 +43,7 @@ import javax.persistence.OrderBy;
 
 import javax.persistence.Table;
 
-/**
- * Matrícula de um aluno em um plano, numa unidade, em uma data.
- * É a "venda" do domínio: cliente (aluno) + item (plano) + local (unidade) + data.
- */
+/** Uma matrícula representa uma venda de plano a um aluno em uma unidade e data. */
 @Entity
 @Table(name = "matricula")
 @NamedQuery(name = "Matricula.faturamentoPorUnidade",
@@ -99,18 +96,13 @@ public class Matricula {
     @Column(name = "valor_liquido", nullable = false, precision = 10, scale = 2)
     private BigDecimal valorLiquido;
 
-    /* @ManyToMany unidirecional: serviços extras contratados na matrícula. */
     @ManyToMany
     @JoinTable(name = "matricula_servico",
         joinColumns = @JoinColumn(name = "matricula_id"),
         inverseJoinColumns = @JoinColumn(name = "servico_id"))
     private Set<ServicoAdicional> servicos = new HashSet<>();
 
-    /*
-     * @OneToMany bidirecional (lado inverso de Pagamento.matricula).
-     * cascade ALL + orphanRemoval: as parcelas pertencem à matrícula; salvar a
-     * matrícula salva as parcelas, e remover uma parcela da lista apaga do banco.
-     */
+    /* As parcelas pertencem à matrícula. Remover uma parcela da coleção também a exclui do banco. */
     @OneToMany(mappedBy = "matricula", cascade = CascadeType.ALL, orphanRemoval = true)
     @OrderBy("numeroParcela")
     private List<Pagamento> pagamentos = new ArrayList<>();

@@ -43,21 +43,12 @@ public class Aluno extends Pessoa {
     @Column(name = "data_cadastro", nullable = false)
     private LocalDate dataCadastro;
 
-    /*
-     * @OneToOne unidirecional: o aluno é o lado dono (tem a FK ficha_medica_id).
-     * cascade ALL + orphanRemoval: a ficha não existe sem o aluno, então é salva,
-     * atualizada e removida junto com ele.
-     * LAZY: a ficha só é lida quando alguém precisar dela (não em toda listagem).
-     */
+    /* O ciclo de vida da ficha médica depende do aluno. Ela é excluída ao desvinculá-la. */
     @OneToOne(cascade = CascadeType.ALL, orphanRemoval = true, fetch = FetchType.LAZY)
     @JoinColumn(name = "ficha_medica_id", unique = true)
     private FichaMedica fichaMedica;
 
-    /*
-     * Lado inverso do @ManyToOne Matricula.aluno. Sem cascade: matrícula tem ciclo
-     * de vida próprio (é um fato de negócio, não deve sumir/ser criada por tabela).
-     * LAZY é o padrão de @OneToMany; um aluno pode ter dezenas de matrículas.
-     */
+    /* A matrícula tem ciclo de vida próprio e fica fora da cascata do aluno. */
     @OneToMany(mappedBy = "aluno")
     private List<Matricula> matriculas = new ArrayList<>();
 

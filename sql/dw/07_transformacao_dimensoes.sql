@@ -1,15 +1,7 @@
--- =============================================================================
--- TRANSFORMAÇÃO (na staging) e CARGA DAS DIMENSÕES
---   limpeza ......... TRIM e espaços repetidos removidos
---   padronização .... nomes em "Título" quando vierem todo em maiúsculas/minúsculas,
---                     UF em maiúsculas, sexo e enums legíveis, pacote a partir do código
---   nulos ........... textos ausentes viram 'Não informado'; data de nascimento
---                     ausente vira faixa etária 'Não informada'; desconto nulo vira 0
---   derivados ....... faixa etária, meses do plano, valor dos serviços e do plano
---   SCD tipo 1 ...... plano, unidade, consultor, serviço (sobrescreve)
---   SCD tipo 2 ...... aluno: mudança de bairro, cidade ou UF cria nova versão
--- =============================================================================
-SET client_encoding = 'UTF8';   -- arquivos salvos em UTF-8 (evita acentos quebrados no Windows)
+-- Transformação na staging e carga das dimensões.
+-- Textos ausentes recebem valores padrão, e desconto ausente vale zero.
+-- SCD 1 atualiza plano, unidade, consultor e serviço. SCD 2 registra mudanças no endereço do aluno.
+SET client_encoding = 'UTF8';
 
 -- Padroniza um texto: tira espaços extras e só aplica INITCAP quando o valor
 -- veio todo em maiúsculas ou todo em minúsculas (preserva "Planalto 13 de Maio").
@@ -95,7 +87,7 @@ END $$;
 CREATE OR REPLACE PROCEDURE stg.carregar_dimensoes()
 LANGUAGE plpgsql AS $$
 BEGIN
-    -- ---------- SCD tipo 1: insere o que é novo e sobrescreve o que mudou ----------
+    -- SCD tipo 1: mantém o valor mais recente dos atributos.
     INSERT INTO dw.dim_plano (id_origem, codigo, nome, categoria, pacote, periodicidade,
                               meses, valor_mensal, ativo)
     SELECT id_origem, codigo, nome, categoria, pacote, periodicidade, meses, valor_mensal, ativo
@@ -124,8 +116,7 @@ BEGIN
     ON CONFLICT (id_origem) DO UPDATE SET
         nome = EXCLUDED.nome, valor_mensal = EXCLUDED.valor_mensal;
 
-    -- ---------- SCD tipo 2 no aluno (bairro, cidade, UF) ----------
-    -- 1) encerra a versão atual de quem mudou de endereço
+    -- SCD tipo 2: encerra ontem a versão cujo bairro, cidade ou UF mudou.
     UPDATE dw.dim_aluno d
        SET data_fim = CURRENT_DATE - 1,
            atual    = FALSE
@@ -134,8 +125,7 @@ BEGIN
        AND d.atual
        AND (d.bairro, d.cidade, d.uf) IS DISTINCT FROM (s.bairro, s.cidade, s.uf);
 
-    -- 2) cria a versão atual para alunos novos e para os que acabaram de mudar.
-    --    Aluno novo: a versão vale desde o cadastro. Aluno que mudou: vale a partir de hoje.
+    -- A primeira versão vale desde o cadastro. Após mudar o endereço, a nova versão vale desde hoje.
     INSERT INTO dw.dim_aluno (id_origem, nome, sexo, faixa_etaria, bairro, cidade, uf,
                               data_cadastro, data_inicio, data_fim, atual)
     SELECT s.id_origem, s.nome, s.sexo, s.faixa_etaria, s.bairro, s.cidade, s.uf, s.data_cadastro,
@@ -146,7 +136,7 @@ BEGIN
     FROM stg.aluno s
     WHERE NOT EXISTS (SELECT 1 FROM dw.dim_aluno d WHERE d.id_origem = s.id_origem AND d.atual);
 
-    -- 3) atributos que NÃO guardam histórico (tipo 1) são corrigidos na versão atual
+    -- Os demais atributos do aluno são tratados como SCD tipo 1.
     UPDATE dw.dim_aluno d
        SET nome = s.nome, sexo = s.sexo, faixa_etaria = s.faixa_etaria,
            data_cadastro = s.data_cadastro

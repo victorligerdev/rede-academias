@@ -37,7 +37,6 @@ public class Unidade {
     @Embedded
     private Endereco endereco;
 
-    /* Lado inverso (mappedBy) do bidirecional com Funcionario.unidade. */
     @OneToMany(mappedBy = "unidade")
     private List<Funcionario> funcionarios = new ArrayList<>();
 

@@ -1,9 +1,7 @@
--- =============================================================================
 -- VALIDAÇÃO DA CARGA - rode depois de CALL stg.executar_etl();
 --   psql -U postgres -d academia -f sql/dw/11_validacao.sql
 -- Compare contagens e totais entre os modelos. Os indicadores de divergência devem retornar zero.
--- =============================================================================
-SET client_encoding = 'UTF8';   -- arquivos salvos em UTF-8 (evita acentos quebrados no Windows)
+SET client_encoding = 'UTF8';
 
 \echo '== 1. Contagem de linhas antes/depois da última execução =='
 SELECT l.etapa, l.tabela, l.linhas_antes, l.linhas_depois,

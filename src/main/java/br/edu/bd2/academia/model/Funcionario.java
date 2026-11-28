@@ -31,7 +31,6 @@ public class Funcionario extends Pessoa {
     @Column(name = "data_admissao")
     private LocalDate dataAdmissao;
 
-    /* Lado dono do relacionamento bidirecional Unidade 1 - N Funcionario. */
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "unidade_id")
     private Unidade unidade;

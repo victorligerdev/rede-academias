@@ -19,7 +19,6 @@ import java.time.format.DateTimeFormatter;
 import java.util.List;
 import java.util.Scanner;
 
-/** Interface de console para CRUD, carga e demonstração das consultas. */
 public class Main {
     private static final Scanner IN = new Scanner(System.in);
     private static final DateTimeFormatter BR = DateTimeFormatter.ofPattern("dd/MM/yyyy");

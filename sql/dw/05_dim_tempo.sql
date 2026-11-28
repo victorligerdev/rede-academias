@@ -1,9 +1,7 @@
--- =============================================================================
 -- Geração da dimensão TEMPO: uma linha por dia, sem depender do OLTP.
 -- Uso: CALL stg.gerar_dim_tempo(DATE '2024-01-01', DATE '2027-12-31');
 -- Pode ser chamada de novo para estender o período (ON CONFLICT ignora dias já existentes).
--- =============================================================================
-SET client_encoding = 'UTF8';   -- arquivos salvos em UTF-8 (evita acentos quebrados no Windows)
+SET client_encoding = 'UTF8';
 CREATE OR REPLACE PROCEDURE stg.gerar_dim_tempo(p_inicio DATE, p_fim DATE)
 LANGUAGE plpgsql AS $$
 BEGIN

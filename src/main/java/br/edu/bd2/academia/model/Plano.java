@@ -45,17 +45,12 @@ public class Plano {
     @Column(nullable = false)
     private boolean ativo = true;
 
-    /* Muitos planos para uma categoria. LAZY: na maioria das telas só precisamos do plano. */
+    /* A categoria é carregada sob demanda porque a maioria das telas só usa dados do plano. */
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "categoria_id")
     private CategoriaPlano categoria;
 
-    /*
-     * @ManyToMany: um plano dá acesso a várias modalidades e uma modalidade está
-     * em vários planos. O JPA cria a tabela associativa plano_modalidade.
-     * Sem cascade: modalidades são cadastros independentes, não devem ser
-     * criadas/apagadas junto com um plano.
-     */
+    /* Modalidades têm cadastro independente e ficam fora da cascata do plano. */
     @ManyToMany
     @JoinTable(name = "plano_modalidade",
             joinColumns = @JoinColumn(name = "plano_id"),

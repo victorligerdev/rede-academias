@@ -37,14 +37,11 @@ public class ConsultasCriteria {
         CriteriaQuery<Matricula> cq = cb.createQuery(Matricula.class);
         Root<Matricula> m = cq.from(Matricula.class);
 
-        // JOIN FETCH: carrega aluno, plano e unidade no mesmo SELECT (evita
-        // N+1 na listagem)
+        // JOIN FETCH evita N+1 ao exibir aluno, plano e unidade na listagem.
         m.fetch("aluno");
         m.fetch("plano");
         m.fetch("unidade");
 
-        // Caminhos usados nos filtros (navegação por atributos, como na
-        // JPQL: m.plano.categoria.nome)
         Path<Plano> plano = m.get("plano");
         Path<Aluno> aluno = m.get("aluno");
         Path<Unidade> unidade = m.get("unidade");

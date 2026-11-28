@@ -18,14 +18,11 @@
     </properties>
 
     <dependencies>
-        <!-- Hibernate 5.2.10 (implementação da JPA 2.1).
-             Desde a 5.2 já inclui o suporte a java.time -->
         <dependency>
             <groupId>org.hibernate</groupId>
             <artifactId>hibernate-core</artifactId>
             <version>5.2.10.Final</version>
         </dependency>
-        <!-- Driver JDBC do PostgreSQL -->
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
@@ -34,9 +31,7 @@
     </dependencies>
 
     <profiles>
-        <!-- Só é ativado se alguém rodar com Java 9+ (no JDK 8 exigido pela
-             disciplina não faz nada). O Hibernate 5.2 depende do JAXB,
-             que saiu do JDK a partir do Java 11. -->
+        <!-- Inclui JAXB para o Hibernate em JDKs que não o fornecem, como o Java 11. -->
         <profile>
             <id>java9mais</id>
             <activation><jdk>[9,)</jdk></activation>

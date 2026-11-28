@@ -23,18 +23,15 @@ public class GenericDAO<T, ID> {
         this.classe = classe;
     }
 
-    /** CREATE: entidade nova (new) passa para managed e é inserida no commit. */
     public T salvar(T entidade) {
         executarEmTransacao(e -> e.persist(entidade));
         return entidade;
     }
 
-    /** UPDATE: copia o estado de uma entidade detached para uma managed. */
     public T atualizar(T entidade) {
         return executarComRetorno(e -> e.merge(entidade));
     }
 
-    /** DELETE: managed -> removed; o DELETE é enviado no commit. */
     public void remover(ID id) {
         executarEmTransacao(e -> {
             T entidade = e.find(classe, id);
@@ -44,12 +41,10 @@ public class GenericDAO<T, ID> {
         });
     }
 
-    /** READ por chave primária (consulta primeiro o cache de 1º nível). */
     public T buscarPorId(ID id) {
         return em.find(classe, id);
     }
 
-    /** READ de todos, via Criteria (funciona para qualquer T). */
     public List<T> listarTodos() {
         CriteriaBuilder cb = em.getCriteriaBuilder();
         CriteriaQuery<T> cq = cb.createQuery(classe);
@@ -57,7 +52,7 @@ public class GenericDAO<T, ID> {
         return em.createQuery(cq).getResultList();
     }
 
-    /** READ paginado: pagina começa em 0. */
+    /** A primeira página tem índice zero. */
     public List<T> listarPaginado(int pagina, int tamanho) {
         return em.createQuery("SELECT x FROM " + classe.getSimpleName() + " x ORDER BY x.id", classe)
                  .setFirstResult(pagina * tamanho)
@@ -70,7 +65,6 @@ public class GenericDAO<T, ID> {
                  .getSingleResult();
     }
 
-    // ---------- controle de transação ----------
     protected void executarEmTransacao(Consumer<EntityManager> acao) {
         executarComRetorno(e -> { acao.accept(e); return null; });
     }

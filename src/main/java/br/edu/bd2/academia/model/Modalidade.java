@@ -26,7 +26,6 @@ public class Modalidade {
     @Column(length = 200)
     private String descricao;
 
-    /* Lado inverso do @ManyToMany Plano.modalidades. */
     @ManyToMany(mappedBy = "modalidades")
     private Set<Plano> planos = new HashSet<>();
 

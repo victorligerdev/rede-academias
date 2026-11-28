@@ -17,13 +17,8 @@ import javax.persistence.InheritanceType;
 import javax.persistence.Table;
 
 /**
- * Raiz da hierarquia de herança Pessoa -> Aluno / Funcionario.
- *
- * Estratégia JOINED: uma tabela "pessoa" com os campos comuns e uma tabela
- * para cada subclasse (aluno, funcionario) ligada pela mesma chave primária.
- * Escolhida porque deixa o modelo normalizado (sem colunas nulas de outra
- * subclasse, como aconteceria no SINGLE_TABLE) e permite consultas
- * polimórficas ("FROM Pessoa") sem UNION, como exigiria TABLE_PER_CLASS.
+ * A estratégia JOINED mantém os campos específicos em tabelas ligadas a pessoa pela mesma chave.
+ * Ela evita colunas de outras subclasses na tabela base e permite consultas polimórficas sem UNION.
  */
 @Entity
 @Table(name = "pessoa")

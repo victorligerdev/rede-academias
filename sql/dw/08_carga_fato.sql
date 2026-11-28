@@ -1,14 +1,11 @@
--- =============================================================================
 -- Carga incremental da fato: uma linha por matrícula, com serviços em tabela ponte.
 -- A chave do aluno aponta para a versão vigente na data da matrícula ou, se nenhuma cobrir a data,
 -- para a versão atual.
--- =============================================================================
-SET client_encoding = 'UTF8';   -- arquivos salvos em UTF-8 (evita acentos quebrados no Windows)
+SET client_encoding = 'UTF8';
 CREATE OR REPLACE PROCEDURE stg.carregar_fato()
 LANGUAGE plpgsql AS $$
 DECLARE v_min DATE; v_max DATE;
 BEGIN
-    -- garante que a dimensão Tempo cobre todas as datas que vão entrar
     SELECT min(data_matricula), max(data_matricula) INTO v_min, v_max FROM stg.matricula;
     IF v_min IS NOT NULL THEN
         CALL stg.gerar_dim_tempo(v_min, v_max);
@@ -25,7 +22,7 @@ BEGIN
      WHERE f.id_matricula = m.id_matricula
        AND (f.status, f.valor_liquido) IS DISTINCT FROM (m.status, m.valor_liquido);
 
-    -- 2) matrículas novas
+    -- Converte as chaves de origem em chaves das dimensões para as matrículas novas.
     INSERT INTO dw.fato_matricula (id_matricula, sk_tempo, sk_aluno, sk_plano, sk_unidade,
         sk_consultor, status, quantidade, meses, qtd_servicos, valor_plano, valor_servicos,
         valor_bruto, desconto, valor_liquido, valor_mensal_liquido, percentual_desconto)
@@ -59,7 +56,6 @@ BEGIN
     ) a
     WHERE NOT EXISTS (SELECT 1 FROM dw.fato_matricula f WHERE f.id_matricula = m.id_matricula);
 
-    -- 3) serviços adicionais das matrículas carregadas
     INSERT INTO dw.ponte_matricula_servico (id_matricula, sk_servico)
     SELECT ms.id_matricula, s.sk_servico
     FROM stg.matricula_servico ms

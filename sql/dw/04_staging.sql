@@ -1,7 +1,5 @@
--- =============================================================================
 -- As tabelas de extração são esvaziadas a cada ETL. O controle de execuções e o log persistem.
--- =============================================================================
-SET client_encoding = 'UTF8';   -- arquivos salvos em UTF-8 (evita acentos quebrados no Windows)
+SET client_encoding = 'UTF8';
 SET client_min_messages = warning;
 
 DROP TABLE IF EXISTS stg.aluno, stg.unidade, stg.plano, stg.consultor,
@@ -101,7 +99,6 @@ CREATE TABLE stg.matricula_servico (
     servico_id   BIGINT
 );
 
--- Função auxiliar: conta as linhas de qualquer tabela
 CREATE OR REPLACE FUNCTION stg.contar(p_tabela TEXT) RETURNS BIGINT
 LANGUAGE plpgsql AS $$
 DECLARE v BIGINT;

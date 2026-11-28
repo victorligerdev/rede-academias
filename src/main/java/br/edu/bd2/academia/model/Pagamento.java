@@ -33,7 +33,6 @@ import javax.persistence.Temporal;
 
 import javax.persistence.TemporalType;
 
-/** Parcela de pagamento de uma matrícula. */
 @Entity
 @Table(name = "pagamento")
 public class Pagamento {
@@ -42,7 +41,6 @@ public class Pagamento {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    /* Lado dono do bidirecional Matricula 1 - N Pagamento (tem a FK matricula_id). */
     @ManyToOne(fetch = FetchType.LAZY, optional = false)
     @JoinColumn(name = "matricula_id")
     private Matricula matricula;
@@ -67,7 +65,7 @@ public class Pagamento {
     @Column(nullable = false, length = 10)
     private StatusPagamento status;
 
-    /* Exemplo de @Temporal com java.util.Date (API antiga); as demais datas usam java.time. */
+    /* Exemplo de mapeamento de java.util.Date com @Temporal. As demais datas usam java.time. */
     @Temporal(TemporalType.TIMESTAMP)
     @Column(name = "registrado_em", nullable = false)
     private Date registradoEm = new Date();

@@ -38,8 +38,7 @@ import br.edu.bd2.academia.model.Unidade;
  */
 public class CargaDados {
 
-    /** "Hoje" para a simulação. Matrículas após esta data não são geradas.
-     */
+    /** Limite superior das datas de matrícula na simulação. */
     public static final LocalDate DATA_REFERENCIA = LocalDate.of(2026, 11,
             13);
     public static final LocalDate INICIO_HISTORICO = LocalDate.of(2024, 11,
@@ -60,8 +59,6 @@ public class CargaDados {
     private final List<Plano> planos = new ArrayList<>();
     private final List<ServicoAdicional> servicos = new ArrayList<>();
 
-    // ------------------------------------------------------------------
-    // dados base
 
     private static final String[] NOMES_M = {"João", "Pedro", "Lucas",
             "Gabriel", "Matheus", "Rafael", "Gustavo",
@@ -98,7 +95,6 @@ public class CargaDados {
             "Hipertensão controlada",
             "Lesão no joelho (LCA)", "Hérnia de disco lombar", "Asma leve",
             "Diabetes tipo 2", "Tendinite no ombro"};
-    // cidade, UF, bairros
     private static final String[][] CIDADES = {
             {"Natal", "RN", "Ponta Negra", "Capim Macio", "Lagoa Nova", "Tirol",
                     "Petrópolis", "Candelária", "Neópolis"},
@@ -146,8 +142,7 @@ public class CargaDados {
             }
             matriculas += geradas.size();
 
-            if (alunos % 50 == 0) { // descarrega o contexto de persistência
-                // para não acumular memória
+            if (alunos % 50 == 0) { // Limita o tamanho do contexto de persistência.
                 em.flush();
                 em.clear();
                 recarregarReferencias();
@@ -157,8 +152,7 @@ public class CargaDados {
                         matriculas);
             }
         }
-        // alguns alunos que só se cadastraram (usados na consulta
-        // Aluno.semMatricula)
+        // Garante casos para a consulta Aluno.semMatricula.
         for (int i = 0; i < ALUNOS_SEM_MATRICULA; i++) {
 
             LocalDate cad = DATA_REFERENCIA.minusDays(1 + rnd.nextInt(90));
@@ -174,7 +168,7 @@ public class CargaDados {
         return matriculas;
     }
 
-    /** Apaga todos os dados (TRUNCATE em todas as tabelas do OLTP). */
+    /** Apaga os dados do OLTP e reinicia as sequências de identidade. */
     public void limpar() {
         em.getTransaction().begin();
         em.createNativeQuery("TRUNCATE TABLE pagamento, matricula_servico, matricula, plano_modalidade, plano, "
@@ -184,8 +178,7 @@ public class CargaDados {
         em.clear();
     }
 
-    /** Depois de em.clear() as entidades base ficam detached: buscamos de
-     * novo as referências. */
+    /** Readquire as referências após em.clear(), que desvincula as entidades do contexto. */
     private void recarregarReferencias() {
         for (int i = 0; i < unidades.size(); i++) {
             unidades.set(i, em.getReference(Unidade.class,
@@ -208,8 +201,6 @@ public class CargaDados {
         }
     }
 
-    // ------------------------------------------------------------------
-    // cadastros base
 
     private void criarUnidadesEFuncionarios() {
         String[][] dados = {
@@ -322,8 +313,7 @@ public class CargaDados {
                             .multiply(BigDecimal.valueOf(FATOR_CATEGORIA[c] *
                                     descontoPeriodo))
                             .setScale(0, RoundingMode.HALF_UP)
-                            .subtract(new BigDecimal("0.10")); // preço
-                    // "psicológico": 99,90
+                            .subtract(new BigDecimal("0.10")); // Aplica a terminação de preço em 90 centavos.
                     Plano p = new Plano();
                     p.setCodigo(SIGLA_CATEGORIA[c] + "-" + pac[1] + "-" +
                             per.name().substring(0, 3));
@@ -360,8 +350,6 @@ public class CargaDados {
         }
     }
 
-    // ------------------------------------------------------------------
-    // alunos e matrículas
 
     private Aluno criarAluno(int unidadeCasa, LocalDate dataCadastro) {
         Aluno a = new Aluno();
@@ -370,7 +358,7 @@ public class CargaDados {
                 dataCadastro.minusYears(idade).minusDays(rnd.nextInt(365));
         preencherPessoa(a, unidadeCasa, nasc);
         a.setDataCadastro(dataCadastro);
-        if (rnd.nextDouble() < 0.85) { // 85% fizeram avaliação
+        if (rnd.nextDouble() < 0.85) {
             BigDecimal peso = BigDecimal.valueOf(50 + rnd.nextInt(60) +
                     rnd.nextInt(10) / 10.0).setScale(1, RoundingMode.HALF_UP);
             int altura = a.getSexo() == Sexo.FEMININO ? 152 + rnd.nextInt(26)
@@ -382,11 +370,7 @@ public class CargaDados {
         return a;
     }
 
-    /**
-     * Simula a "vida" do aluno na academia: matrícula inicial, renovações
-     * (às vezes trocando
-     * de plano), desistência e eventual retorno meses depois.
-     */
+    /** Simula matrícula inicial, renovações, desistência e eventual retorno. */
 
     private List<Matricula> gerarHistoricoDeMatriculas(Aluno a, int
             unidadeCasa) {
@@ -461,7 +445,6 @@ public class CargaDados {
                 plano.getValorTotal().add(mensalServicos.multiply(BigDecimal.valueOf(meses)))
                 ;
 
-        // forma de pagamento e parcelamento
         FormaPagamento forma = sortearForma();
         boolean aVista = meses > 1 && (forma == FormaPagamento.PIX || forma
                 == FormaPagamento.DINHEIRO
@@ -482,7 +465,6 @@ public class CargaDados {
         m.setDesconto(desconto);
         m.setValorLiquido(liquido);
 
-        // status da matrícula
         boolean cancela = rnd.nextDouble() < 0.06;
         LocalDate dataCancelamento = null;
         if (cancela) {
@@ -502,7 +484,6 @@ public class CargaDados {
             m.setStatus(StatusMatricula.ATIVA);
         }
 
-        // parcelas
         BigDecimal valorParcela =
                 liquido.divide(BigDecimal.valueOf(parcelas), 2, RoundingMode.DOWN);
         BigDecimal resto =
@@ -575,7 +556,6 @@ public class CargaDados {
     private Plano sortearPlano(Aluno a) {
         int idade = a.getDataCadastro().getYear() -
                 a.getDataNascimento().getYear();
-        // categoria
         int cat;
         double r = rnd.nextDouble();
         if (idade <= 24 && r < 0.45) cat = 0;                     // estudante
@@ -583,7 +563,6 @@ public class CargaDados {
         else if (r < 0.72) cat = 2;                       // plus
         else if (r < 0.88) cat = 3;                       // premium
         else cat = 4;                                     // corporativo
-        // pacote
         int pac;
         r = rnd.nextDouble();
         if (idade >= 55 && r < 0.45) pac = 2;             // aquático para 55+
@@ -592,7 +571,6 @@ public class CargaDados {
         else if (r < 0.76) pac = 2;
         else if (r < 0.87) pac = 3;
         else pac = 4;
-        // periodicidade
         int per;
         r = rnd.nextDouble();
         if (r < 0.45) per = 0;
@@ -601,8 +579,7 @@ public class CargaDados {
         else per = 3;
         Plano p = planos.get(cat * 20 + pac * 4 + per);
         if (!p.isAtivo()) {
-            p = planos.get(cat * 20 + pac * 4 + 1); // descontinuado ->
-            // trimestral
+            p = planos.get(cat * 20 + pac * 4 + 1); // Usa o plano trimestral quando a opção escolhida foi descontinuada.
         }
         return p;
     }
@@ -619,11 +596,11 @@ public class CargaDados {
 
     private int sortearIdade() {
         double r = rnd.nextDouble();
-        if (r < 0.25) return 16 + rnd.nextInt(9);     // 16-24
-        if (r < 0.60) return 25 + rnd.nextInt(10);    // 25-34
-        if (r < 0.82) return 35 + rnd.nextInt(10);    // 35-44
-        if (r < 0.93) return 45 + rnd.nextInt(10);    // 45-54
-        return 55 + rnd.nextInt(20);                  // 55-74
+        if (r < 0.25) return 16 + rnd.nextInt(9);
+        if (r < 0.60) return 25 + rnd.nextInt(10);
+        if (r < 0.82) return 35 + rnd.nextInt(10);
+        if (r < 0.93) return 45 + rnd.nextInt(10);
+        return 55 + rnd.nextInt(20);
     }
 
     private void preencherPessoa(Pessoa p, int idxCidade, LocalDate nasc) {

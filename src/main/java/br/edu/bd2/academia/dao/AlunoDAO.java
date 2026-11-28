@@ -31,7 +31,6 @@ public class AlunoDAO extends GenericDAO<Aluno, Long> {
                  .getResultList();
     }
 
-    /** Usa a @NamedQuery declarada em Aluno. */
     public List<Aluno> porCidade(String cidade) {
         return em.createNamedQuery("Aluno.porCidade", Aluno.class)
                  .setParameter("cidade", cidade)
