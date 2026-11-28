@@ -1,0 +1,2101 @@
+id_matricula,categoria,pacote,periodicidade,servicos
+1,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+2,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+3,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+4,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+5,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+6,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+7,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+8,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Semestral,
+9,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+10,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+11,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+12,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+13,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+14,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+15,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+16,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+17,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+18,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+19,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+20,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+21,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+22,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+23,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+24,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+25,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+26,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Personal Trainer
+27,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Personal Trainer
+28,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+29,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+30,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+31,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+32,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+33,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+34,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+35,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+36,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+37,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+38,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+39,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+40,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+41,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+42,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+43,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+44,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+45,Categoria: Premium,Pacote: Total,Periodicidade: Anual,
+46,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+47,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+48,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+49,Categoria: Premium,Pacote: Lutas,Periodicidade: Mensal,
+50,Categoria: Premium,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+51,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+52,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Anual,
+53,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+54,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+55,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+56,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+57,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+58,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+59,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+60,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,
+61,Categoria: Básico,Pacote: Total,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+62,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+63,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+64,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+65,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+66,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+67,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+68,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+69,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+70,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+71,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+72,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+73,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+74,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+75,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+76,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+77,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+78,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+79,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+80,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+81,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+82,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+83,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+84,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+85,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+86,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+87,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+88,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+89,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+90,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Anual,
+91,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+92,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+93,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+94,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+95,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+96,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+97,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+98,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+99,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+100,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+101,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+102,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+103,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+104,Categoria: Estudante,Pacote: Total,Periodicidade: Semestral,
+105,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+106,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+107,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Anual,
+108,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Anual,
+109,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,
+110,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,
+111,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+112,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+113,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+114,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+115,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+116,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+117,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+118,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+119,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+120,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+121,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+122,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+123,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+124,Categoria: Estudante,Pacote: Total,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+125,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+126,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+127,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+128,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+129,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+130,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+131,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+132,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+133,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+134,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+135,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+136,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+137,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+138,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+139,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+140,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+141,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+142,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+143,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+144,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+145,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+146,Categoria: Premium,Pacote: Total,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+147,Categoria: Premium,Pacote: Total,Periodicidade: Anual,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+148,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+149,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+150,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+151,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+152,Categoria: Plus,Pacote: Total,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+153,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+154,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+155,Categoria: Estudante,Pacote: Lutas,Periodicidade: Semestral,
+156,Categoria: Estudante,Pacote: Lutas,Periodicidade: Semestral,
+157,Categoria: Estudante,Pacote: Lutas,Periodicidade: Semestral,
+158,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+159,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+160,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+161,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+162,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+163,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+164,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+165,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+166,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+167,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+168,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+169,Categoria: Plus,Pacote: Aquático,Periodicidade: Trimestral,
+170,Categoria: Plus,Pacote: Aquático,Periodicidade: Trimestral,
+171,Categoria: Plus,Pacote: Aquático,Periodicidade: Trimestral,
+172,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+173,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+174,Categoria: Premium,Pacote: Lutas,Periodicidade: Mensal,
+175,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+176,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+177,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+178,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+179,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+180,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo
+181,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+182,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+183,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+184,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+185,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+186,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+187,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+188,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+189,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+190,Categoria: Estudante,Pacote: Total,Periodicidade: Trimestral,
+191,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+192,Categoria: Plus,Pacote: Lutas,Periodicidade: Semestral,
+193,Categoria: Plus,Pacote: Lutas,Periodicidade: Semestral,
+194,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+195,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+196,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+197,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+198,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+199,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+200,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+201,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,
+202,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,
+203,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+204,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+205,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Personal Trainer
+206,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+207,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+208,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+209,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+210,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+211,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+212,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+213,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+214,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+215,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+216,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+217,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+218,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+219,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+220,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,
+221,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+222,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+223,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+224,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+225,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+226,Categoria: Plus,Pacote: Aquático,Periodicidade: Trimestral,
+227,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+228,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+229,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+230,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+231,Categoria: Plus,Pacote: Lutas,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+232,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+233,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+234,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+235,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+236,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+237,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+238,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+239,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo
+240,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+241,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+242,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+243,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+244,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+245,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+246,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+247,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+248,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+249,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+250,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+251,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+252,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+253,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+254,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+255,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+256,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+257,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+258,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+259,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+260,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+261,Categoria: Premium,Pacote: Aquático,Periodicidade: Trimestral,
+262,Categoria: Premium,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Personal Trainer
+263,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+264,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+265,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo
+266,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+267,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+268,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+269,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+270,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+271,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+272,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+273,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+274,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+275,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+276,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+277,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+278,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+279,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+280,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+281,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+282,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+283,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+284,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+285,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+286,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+287,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+288,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+289,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+290,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+291,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+292,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+293,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+294,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+295,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+296,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+297,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+298,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+299,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+300,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+301,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+302,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+303,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+304,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+305,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+306,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+307,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+308,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Personal Trainer
+309,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+310,Categoria: Estudante,Pacote: Total,Periodicidade: Trimestral,
+311,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+312,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+313,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+314,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+315,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+316,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+317,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+318,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+319,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+320,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+321,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+322,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+323,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+324,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+325,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+326,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+327,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+328,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+329,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+330,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+331,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+332,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo
+333,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+334,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+335,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+336,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+337,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+338,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+339,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+340,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer
+341,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+342,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+343,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+344,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+345,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+346,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+347,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+348,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+349,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+350,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+351,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+352,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+353,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+354,Categoria: Plus,Pacote: Aquático,Periodicidade: Trimestral,
+355,Categoria: Plus,Pacote: Aquático,Periodicidade: Trimestral,
+356,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+357,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,
+358,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+359,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+360,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+361,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+362,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+363,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+364,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+365,Categoria: Premium,Pacote: Total,Periodicidade: Trimestral,
+366,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,
+367,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+368,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+369,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+370,Categoria: Premium,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+371,Categoria: Premium,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+372,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Anual,
+373,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+374,Categoria: Premium,Pacote: Total,Periodicidade: Semestral,Serviço: Personal Trainer
+375,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+376,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+377,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+378,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+379,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+380,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+381,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+382,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+383,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+384,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+385,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+386,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+387,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+388,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+389,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+390,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+391,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+392,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+393,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+394,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+395,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+396,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+397,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+398,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+399,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+400,Categoria: Plus,Pacote: Total,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+401,Categoria: Plus,Pacote: Total,Periodicidade: Anual,
+402,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+403,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+404,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+405,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+406,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+407,Categoria: Básico,Pacote: Total,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+408,Categoria: Básico,Pacote: Total,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+409,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+410,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+411,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+412,Categoria: Estudante,Pacote: Lutas,Periodicidade: Anual,Serviço: Armário Fixo
+413,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+414,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+415,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+416,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+417,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+418,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+419,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+420,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+421,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+422,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+423,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+424,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+425,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+426,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+427,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+428,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+429,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+430,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+431,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+432,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+433,Categoria: Premium,Pacote: Total,Periodicidade: Semestral,Serviço: Armário Fixo
+434,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+435,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+436,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+437,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+438,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+439,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+440,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+441,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+442,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Personal Trainer
+443,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+444,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+445,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Anual,
+446,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Anual,
+447,Categoria: Premium,Pacote: Lutas,Periodicidade: Semestral,Serviço: Armário Fixo
+448,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+449,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+450,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+451,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+452,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+453,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,
+454,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+455,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+456,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+457,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+458,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+459,Categoria: Plus,Pacote: Total,Periodicidade: Anual,
+460,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+461,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+462,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+463,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+464,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+465,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+466,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+467,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+468,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+469,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+470,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+471,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+472,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+473,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+474,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+475,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+476,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+477,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+478,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+479,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo
+480,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+481,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+482,Categoria: Estudante,Pacote: Lutas,Periodicidade: Anual,
+483,Categoria: Estudante,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+484,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+485,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+486,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+487,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+488,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+489,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+490,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+491,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+492,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+493,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+494,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+495,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+496,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+497,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+498,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+499,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+500,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+501,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+502,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+503,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+504,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+505,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+506,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+507,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+508,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+509,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+510,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+511,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+512,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+513,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+514,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+515,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+516,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+517,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Personal Trainer
+518,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+519,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+520,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+521,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+522,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+523,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+524,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+525,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+526,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+527,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+528,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+529,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+530,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+531,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+532,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+533,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+534,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+535,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+536,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo
+537,Categoria: Corporativo,Pacote: Total,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+538,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+539,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+540,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+541,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+542,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+543,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+544,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+545,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+546,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+547,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+548,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+549,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+550,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+551,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+552,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+553,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+554,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+555,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+556,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+557,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+558,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+559,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+560,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+561,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+562,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+563,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+564,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+565,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+566,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+567,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+568,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo
+569,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo
+570,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+571,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+572,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+573,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+574,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+575,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+576,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+577,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+578,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+579,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer
+580,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+581,Categoria: Plus,Pacote: Lutas,Periodicidade: Trimestral,
+582,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+583,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+584,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+585,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+586,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+587,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+588,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+589,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+590,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+591,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+592,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+593,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+594,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+595,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+596,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+597,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+598,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+599,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+600,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+601,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+602,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+603,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+604,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+605,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+606,Categoria: Estudante,Pacote: Aquático,Periodicidade: Mensal,
+607,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+608,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+609,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+610,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+611,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+612,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+613,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+614,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+615,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+616,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+617,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+618,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+619,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+620,Categoria: Plus,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+621,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+622,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+623,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+624,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+625,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,
+626,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,
+627,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+628,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+629,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+630,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,
+631,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+632,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+633,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+634,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+635,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+636,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo
+637,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+638,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+639,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+640,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+641,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+642,Categoria: Estudante,Pacote: Total,Periodicidade: Anual,
+643,Categoria: Estudante,Pacote: Aquático,Periodicidade: Mensal,
+644,Categoria: Premium,Pacote: Lutas,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+645,Categoria: Premium,Pacote: Lutas,Periodicidade: Semestral,Serviço: Personal Trainer
+646,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+647,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+648,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+649,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+650,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+651,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+652,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+653,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,
+654,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+655,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+656,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+657,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+658,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+659,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+660,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+661,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+662,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+663,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+664,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+665,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+666,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+667,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+668,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+669,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+670,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+671,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+672,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer
+673,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+674,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+675,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+676,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+677,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+678,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+679,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+680,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+681,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+682,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+683,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+684,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+685,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+686,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+687,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+688,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+689,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+690,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+691,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+692,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+693,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+694,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+695,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+696,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+697,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+698,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+699,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+700,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+701,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+702,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+703,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+704,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+705,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+706,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+707,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Personal Trainer
+708,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+709,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+710,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+711,Categoria: Estudante,Pacote: Lutas,Periodicidade: Anual,
+712,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+713,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+714,Categoria: Plus,Pacote: Total,Periodicidade: Anual,
+715,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+716,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+717,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+718,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+719,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+720,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+721,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+722,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+723,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+724,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+725,Categoria: Básico,Pacote: Total,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+726,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+727,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+728,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+729,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+730,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+731,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+732,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+733,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+734,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+735,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+736,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+737,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+738,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+739,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+740,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+741,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+742,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+743,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+744,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+745,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+746,Categoria: Plus,Pacote: Total,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+747,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+748,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+749,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+750,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+751,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+752,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+753,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+754,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,Serviço: Personal Trainer
+755,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+756,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+757,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+758,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+759,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+760,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+761,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+762,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+763,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+764,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+765,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+766,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+767,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+768,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+769,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+770,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+771,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+772,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer
+773,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+774,Categoria: Premium,Pacote: Total,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+775,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+776,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+777,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+778,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+779,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+780,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+781,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+782,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+783,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+784,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+785,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+786,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+787,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+788,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+789,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+790,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+791,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+792,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+793,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+794,Categoria: Estudante,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+795,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+796,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+797,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Personal Trainer
+798,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+799,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+800,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+801,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+802,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+803,Categoria: Corporativo,Pacote: Total,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+804,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+805,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+806,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+807,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+808,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+809,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+810,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+811,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+812,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+813,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+814,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+815,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+816,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+817,Categoria: Premium,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo
+818,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+819,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+820,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+821,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+822,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Armário Fixo
+823,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+824,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+825,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+826,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+827,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+828,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+829,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+830,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+831,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo
+832,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+833,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+834,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo
+835,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+836,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+837,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+838,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+839,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+840,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+841,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+842,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+843,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+844,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+845,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+846,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+847,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+848,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+849,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+850,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+851,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+852,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+853,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+854,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+855,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+856,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+857,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+858,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+859,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+860,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+861,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+862,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+863,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+864,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+865,Categoria: Corporativo,Pacote: Total,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+866,Categoria: Corporativo,Pacote: Total,Periodicidade: Anual,
+867,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+868,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Personal Trainer
+869,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+870,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+871,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+872,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+873,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+874,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+875,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+876,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+877,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+878,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+879,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+880,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+881,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+882,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+883,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+884,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+885,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+886,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+887,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+888,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+889,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+890,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+891,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+892,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+893,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+894,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+895,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+896,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+897,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+898,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+899,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+900,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+901,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+902,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+903,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+904,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+905,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+906,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+907,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+908,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,
+909,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+910,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+911,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+912,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+913,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+914,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+915,Categoria: Plus,Pacote: Total,Periodicidade: Anual,
+916,Categoria: Plus,Pacote: Total,Periodicidade: Anual,
+917,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+918,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+919,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+920,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+921,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+922,Categoria: Plus,Pacote: Aquático,Periodicidade: Semestral,
+923,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+924,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+925,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+926,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+927,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+928,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+929,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+930,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,Serviço: Armário Fixo
+931,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+932,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+933,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+934,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+935,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+936,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+937,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+938,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+939,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+940,Categoria: Premium,Pacote: Aquático,Periodicidade: Trimestral,
+941,Categoria: Premium,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+942,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+943,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+944,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+945,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+946,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+947,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo
+948,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+949,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+950,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+951,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+952,Categoria: Estudante,Pacote: Total,Periodicidade: Anual,
+953,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+954,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+955,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+956,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+957,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+958,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+959,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+960,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+961,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+962,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+963,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo
+964,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+965,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+966,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+967,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+968,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+969,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+970,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+971,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,
+972,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Armário Fixo
+973,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+974,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+975,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+976,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Armário Fixo
+977,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+978,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+979,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+980,Categoria: Estudante,Pacote: Aquático,Periodicidade: Mensal,
+981,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+982,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+983,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+984,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+985,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer
+986,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+987,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+988,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+989,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+990,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+991,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+992,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer
+993,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+994,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+995,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+996,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+997,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+998,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+999,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo
+1000,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1001,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1002,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1003,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo
+1004,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1005,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1006,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1007,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1008,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1009,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1010,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1011,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1012,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1013,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+1014,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+1015,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Personal Trainer
+1016,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1017,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,
+1018,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1019,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1020,Categoria: Estudante,Pacote: Aquático,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1021,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1022,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1023,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1024,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1025,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1026,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1027,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1028,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1029,Categoria: Corporativo,Pacote: Total,Periodicidade: Semestral,
+1030,Categoria: Corporativo,Pacote: Total,Periodicidade: Semestral,
+1031,Categoria: Premium,Pacote: Total,Periodicidade: Semestral,
+1032,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo
+1033,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+1034,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1035,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1036,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1037,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1038,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1039,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,
+1040,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,
+1041,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1042,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,
+1043,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1044,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1045,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+1046,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,Serviço: Armário Fixo
+1047,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+1048,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1049,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1050,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+1051,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1052,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+1053,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+1054,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,
+1055,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1056,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1057,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1058,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1059,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1060,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1061,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1062,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1063,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1064,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1065,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1066,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+1067,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1068,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1069,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1070,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1071,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1072,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,
+1073,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,
+1074,Categoria: Corporativo,Pacote: Total,Periodicidade: Anual,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1075,Categoria: Estudante,Pacote: Total,Periodicidade: Anual,
+1076,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1077,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1078,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1079,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1080,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Personal Trainer
+1081,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+1082,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+1083,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1084,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,
+1085,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1086,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1087,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1088,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo
+1089,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1090,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Personal Trainer
+1091,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1092,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1093,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1094,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1095,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1096,Categoria: Premium,Pacote: Lutas,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1097,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1098,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+1099,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1100,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1101,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1102,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1103,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+1104,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1105,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1106,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1107,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1108,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1109,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1110,Categoria: Plus,Pacote: Total,Periodicidade: Anual,
+1111,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Armário Fixo
+1112,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1113,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1114,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo
+1115,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1116,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1117,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1118,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1119,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1120,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1121,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1122,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1123,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1124,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1125,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1126,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1127,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1128,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1129,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1130,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1131,Categoria: Premium,Pacote: Aquático,Periodicidade: Semestral,
+1132,Categoria: Premium,Pacote: Aquático,Periodicidade: Semestral,
+1133,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1134,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1135,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1136,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1137,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1138,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1139,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1140,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1141,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+1142,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1143,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1144,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1145,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1146,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1147,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1148,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1149,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Anual,
+1150,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,
+1151,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1152,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1153,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1154,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1155,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1156,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1157,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1158,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo
+1159,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1160,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1161,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+1162,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1163,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+1164,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1165,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1166,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1167,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,
+1168,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Personal Trainer
+1169,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1170,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1171,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1172,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1173,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1174,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1175,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1176,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+1177,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1178,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1179,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1180,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1181,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1182,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,
+1183,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1184,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1185,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1186,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1187,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1188,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+1189,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+1190,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1191,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1192,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+1193,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+1194,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+1195,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1196,Categoria: Plus,Pacote: Aquático,Periodicidade: Semestral,
+1197,Categoria: Plus,Pacote: Aquático,Periodicidade: Semestral,
+1198,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1199,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer
+1200,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,
+1201,Categoria: Plus,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1202,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1203,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1204,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1205,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1206,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1207,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1208,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1209,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1210,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1211,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1212,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1213,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1214,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1215,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1216,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1217,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1218,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1219,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1220,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo
+1221,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+1222,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,Serviço: Personal Trainer
+1223,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo
+1224,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1225,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,
+1226,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1227,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1228,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1229,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1230,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1231,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1232,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1233,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1234,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1235,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1236,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer
+1237,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1238,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1239,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1240,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1241,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1242,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1243,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1244,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1245,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1246,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1247,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1248,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1249,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1250,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1251,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1252,Categoria: Plus,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1253,Categoria: Plus,Pacote: Lutas,Periodicidade: Trimestral,
+1254,Categoria: Plus,Pacote: Lutas,Periodicidade: Trimestral,
+1255,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1256,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1257,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1258,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1259,Categoria: Estudante,Pacote: Lutas,Periodicidade: Anual,
+1260,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+1261,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1262,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+1263,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1264,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1265,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1266,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1267,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1268,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1269,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1270,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1271,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+1272,Categoria: Básico,Pacote: Total,Periodicidade: Semestral,
+1273,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1274,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1275,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,
+1276,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,
+1277,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1278,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1279,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1280,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1281,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1282,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1283,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1284,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+1285,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1286,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1287,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1288,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1289,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1290,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1291,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1292,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1293,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1294,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1295,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1296,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1297,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1298,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1299,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1300,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+1301,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1302,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1303,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1304,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1305,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1306,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1307,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo
+1308,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1309,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1310,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,
+1311,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+1312,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1313,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+1314,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+1315,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1316,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1317,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1318,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1319,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1320,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1321,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1322,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1323,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1324,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1325,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1326,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1327,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1328,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1329,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1330,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1331,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1332,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1333,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1334,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1335,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+1336,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1337,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1338,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1339,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1340,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1341,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1342,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Personal Trainer
+1343,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+1344,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+1345,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1346,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1347,Categoria: Premium,Pacote: Lutas,Periodicidade: Semestral,
+1348,Categoria: Premium,Pacote: Lutas,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1349,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1350,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1351,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1352,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1353,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1354,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1355,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1356,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+1357,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1358,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1359,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1360,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1361,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1362,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1363,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1364,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1365,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1366,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1367,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1368,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1369,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1370,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1371,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Armário Fixo
+1372,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1373,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1374,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+1375,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1376,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1377,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1378,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1379,Categoria: Premium,Pacote: Total,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1380,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1381,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+1382,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1383,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1384,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1385,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1386,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1387,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1388,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+1389,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1390,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1391,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1392,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+1393,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1394,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1395,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1396,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1397,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1398,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1399,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1400,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1401,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1402,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1403,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,Serviço: Armário Fixo
+1404,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1405,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1406,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1407,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1408,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1409,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1410,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1411,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1412,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1413,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+1414,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1415,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1416,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1417,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1418,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo
+1419,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1420,Categoria: Plus,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Personal Trainer
+1421,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1422,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1423,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Personal Trainer
+1424,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Personal Trainer
+1425,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1426,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1427,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1428,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1429,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1430,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1431,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1432,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1433,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1434,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1435,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1436,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1437,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1438,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1439,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1440,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1441,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1442,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+1443,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+1444,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1445,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1446,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1447,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1448,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1449,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1450,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1451,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1452,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+1453,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1454,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1455,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,
+1456,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+1457,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1458,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1459,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1460,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1461,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1462,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1463,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1464,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1465,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo
+1466,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1467,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1468,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1469,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+1470,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1471,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1472,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1473,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1474,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1475,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1476,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1477,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1478,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1479,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1480,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1481,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1482,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1483,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1484,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1485,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1486,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1487,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1488,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,
+1489,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1490,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1491,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1492,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1493,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1494,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1495,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+1496,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer
+1497,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1498,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1499,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1500,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1501,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,
+1502,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+1503,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+1504,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1505,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1506,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+1507,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1508,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1509,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+1510,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1511,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1512,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1513,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+1514,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1515,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1516,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1517,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+1518,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1519,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+1520,Categoria: Plus,Pacote: Lutas,Periodicidade: Anual,
+1521,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1522,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+1523,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Anual,
+1524,Categoria: Premium,Pacote: Lutas,Periodicidade: Trimestral,
+1525,Categoria: Premium,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1526,Categoria: Premium,Pacote: Lutas,Periodicidade: Trimestral,
+1527,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1528,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1529,Categoria: Corporativo,Pacote: Total,Periodicidade: Anual,
+1530,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1531,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,
+1532,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1533,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Personal Trainer
+1534,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1535,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1536,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1537,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+1538,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1539,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Personal Trainer
+1540,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1541,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1542,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1543,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1544,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1545,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1546,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1547,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1548,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1549,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1550,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,
+1551,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1552,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1553,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1554,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1555,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1556,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1557,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1558,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1559,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1560,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1561,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1562,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1563,Categoria: Estudante,Pacote: Lutas,Periodicidade: Anual,
+1564,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+1565,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1566,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1567,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1568,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1569,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1570,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1571,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1572,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1573,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1574,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1575,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1576,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+1577,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1578,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1579,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1580,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1581,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1582,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1583,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1584,Categoria: Plus,Pacote: Lutas,Periodicidade: Semestral,
+1585,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1586,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1587,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1588,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1589,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1590,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1591,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1592,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1593,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1594,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1595,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Personal Trainer
+1596,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+1597,Categoria: Premium,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1598,Categoria: Premium,Pacote: Lutas,Periodicidade: Trimestral,
+1599,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1600,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1601,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+1602,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1603,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1604,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1605,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1606,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1607,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1608,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1609,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1610,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1611,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1612,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1613,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1614,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer
+1615,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1616,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+1617,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+1618,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,Serviço: Armário Fixo
+1619,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1620,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1621,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+1622,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+1623,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1624,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1625,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+1626,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+1627,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+1628,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+1629,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+1630,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1631,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1632,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1633,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1634,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+1635,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1636,Categoria: Plus,Pacote: Total,Periodicidade: Semestral,
+1637,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1638,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1639,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1640,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1641,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1642,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1643,Categoria: Plus,Pacote: Total,Periodicidade: Anual,
+1644,Categoria: Plus,Pacote: Total,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1645,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1646,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1647,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1648,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1649,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1650,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1651,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+1652,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+1653,Categoria: Básico,Pacote: Lutas,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1654,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1655,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1656,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1657,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1658,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1659,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1660,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+1661,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1662,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1663,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Personal Trainer
+1664,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1665,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+1666,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1667,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1668,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1669,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Personal Trainer
+1670,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1671,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1672,Categoria: Premium,Pacote: Aquático,Periodicidade: Semestral,
+1673,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1674,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1675,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1676,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1677,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1678,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1679,Categoria: Premium,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1680,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1681,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1682,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1683,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1684,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1685,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1686,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1687,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1688,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1689,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1690,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1691,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1692,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1693,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1694,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1695,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1696,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1697,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1698,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1699,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1700,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1701,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1702,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1703,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1704,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1705,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer
+1706,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1707,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1708,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1709,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1710,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1711,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1712,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1713,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+1714,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Personal Trainer
+1715,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1716,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1717,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1718,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1719,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1720,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1721,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1722,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1723,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1724,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1725,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1726,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1727,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1728,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1729,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1730,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1731,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1732,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1733,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1734,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Personal Trainer
+1735,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1736,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1737,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1738,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1739,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1740,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1741,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1742,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1743,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1744,Categoria: Plus,Pacote: Total,Periodicidade: Trimestral,
+1745,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,Serviço: Personal Trainer
+1746,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1747,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1748,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1749,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1750,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1751,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1752,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1753,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1754,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+1755,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,
+1756,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+1757,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+1758,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+1759,Categoria: Estudante,Pacote: Lutas,Periodicidade: Mensal,
+1760,Categoria: Estudante,Pacote: Aquático,Periodicidade: Semestral,
+1761,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+1762,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1763,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1764,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1765,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1766,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1767,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1768,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1769,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1770,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1771,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1772,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1773,Categoria: Plus,Pacote: Lutas,Periodicidade: Semestral,
+1774,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1775,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1776,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1777,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1778,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1779,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+1780,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1781,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1782,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1783,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1784,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1785,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1786,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+1787,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+1788,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1789,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1790,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+1791,Categoria: Premium,Pacote: Total,Periodicidade: Anual,
+1792,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1793,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1794,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1795,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Semestral,
+1796,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1797,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1798,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1799,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1800,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Personal Trainer
+1801,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1802,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1803,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1804,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1805,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1806,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1807,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1808,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1809,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1810,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1811,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+1812,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1813,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1814,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1815,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1816,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1817,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1818,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1819,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1820,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1821,Categoria: Premium,Pacote: Lutas,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1822,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1823,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1824,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1825,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1826,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1827,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1828,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1829,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1830,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1831,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1832,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+1833,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Anual,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1834,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+1835,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1836,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1837,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1838,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1839,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1840,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+1841,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1842,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1843,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1844,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1845,Categoria: Premium,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+1846,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1847,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+1848,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1849,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1850,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1851,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1852,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1853,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1854,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1855,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1856,Categoria: Premium,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo
+1857,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1858,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1859,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1860,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1861,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1862,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1863,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1864,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1865,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1866,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+1867,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1868,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1869,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1870,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1871,Categoria: Corporativo,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo
+1872,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1873,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1874,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+1875,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1876,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1877,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+1878,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1879,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1880,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1881,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1882,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1883,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1884,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+1885,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1886,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1887,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1888,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1889,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1890,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1891,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1892,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1893,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1894,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1895,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1896,Categoria: Plus,Pacote: Musculação,Periodicidade: Semestral,
+1897,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1898,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1899,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1900,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1901,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1902,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1903,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1904,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1905,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1906,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1907,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+1908,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1909,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1910,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1911,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1912,Categoria: Estudante,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo
+1913,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+1914,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+1915,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1916,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+1917,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Semestral,
+1918,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1919,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1920,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1921,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1922,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1923,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1924,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1925,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1926,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1927,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+1928,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1929,Categoria: Básico,Pacote: Aquático,Periodicidade: Anual,
+1930,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+1931,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+1932,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+1933,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1934,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1935,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1936,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1937,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1938,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+1939,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+1940,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1941,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1942,Categoria: Básico,Pacote: Total,Periodicidade: Mensal,
+1943,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1944,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1945,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1946,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1947,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1948,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,
+1949,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+1950,Categoria: Estudante,Pacote: Total,Periodicidade: Mensal,
+1951,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1952,Categoria: Básico,Pacote: Aquático,Periodicidade: Mensal,
+1953,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1954,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,Serviço: Acompanhamento Nutricional
+1955,Categoria: Plus,Pacote: Aquático,Periodicidade: Anual,
+1956,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+1957,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,Serviço: Armário Fixo
+1958,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1959,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+1960,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+1961,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1962,Categoria: Básico,Pacote: Lutas,Periodicidade: Mensal,
+1963,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+1964,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1965,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1966,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1967,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1968,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1969,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Anual,
+1970,Categoria: Plus,Pacote: Musculação,Periodicidade: Anual,
+1971,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+1972,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+1973,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1974,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+1975,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1976,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+1977,Categoria: Básico,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1978,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+1979,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+1980,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Anual,
+1981,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+1982,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1983,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1984,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+1985,Categoria: Corporativo,Pacote: Lutas,Periodicidade: Trimestral,
+1986,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1987,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1988,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1989,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1990,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1991,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1992,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+1993,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+1994,Categoria: Corporativo,Pacote: Musculação,Periodicidade: Trimestral,
+1995,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+1996,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1997,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1998,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+1999,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+2000,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+2001,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+2002,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+2003,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+2004,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+2005,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+2006,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+2007,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+2008,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+2009,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+2010,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+2011,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+2012,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+2013,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+2014,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+2015,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+2016,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+2017,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+2018,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+2019,Categoria: Plus,Pacote: Musculação,Periodicidade: Mensal,
+2020,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Armário Fixo
+2021,Categoria: Premium,Pacote: Total,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+2022,Categoria: Premium,Pacote: Total,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2023,Categoria: Básico,Pacote: Musculação,Periodicidade: Semestral,
+2024,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+2025,Categoria: Corporativo,Pacote: Total,Periodicidade: Anual,Serviço: Armário Fixo
+2026,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+2027,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,
+2028,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+2029,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+2030,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+2031,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,
+2032,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+2033,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+2034,Categoria: Básico,Pacote: Aquático,Periodicidade: Trimestral,
+2035,Categoria: Estudante,Pacote: Musculação,Periodicidade: Anual,
+2036,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+2037,Categoria: Básico,Pacote: Musculação,Periodicidade: Trimestral,
+2038,Categoria: Premium,Pacote: Aquático,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2039,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+2040,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Anual,
+2041,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+2042,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,Serviço: Armário Fixo
+2043,Categoria: Básico,Pacote: Total,Periodicidade: Trimestral,
+2044,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,
+2045,Categoria: Premium,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+2046,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+2047,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+2048,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+2049,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+2050,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2051,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Armário Fixo
+2052,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+2053,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,
+2054,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+2055,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+2056,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+2057,Categoria: Estudante,Pacote: Musculação,Periodicidade: Semestral,
+2058,Categoria: Plus,Pacote: Lutas,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+2059,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,
+2060,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Personal Trainer
+2061,Categoria: Premium,Pacote: Total,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2062,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional
+2063,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2064,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+2065,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+2066,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+2067,Categoria: Corporativo,Pacote: Total,Periodicidade: Trimestral,
+2068,Categoria: Plus,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+2069,Categoria: Básico,Pacote: Musculação + Funcional,Periodicidade: Trimestral,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2070,Categoria: Corporativo,Pacote: Aquático,Periodicidade: Trimestral,
+2071,Categoria: Estudante,Pacote: Musculação,Periodicidade: Mensal,
+2072,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+2073,Categoria: Estudante,Pacote: Musculação,Periodicidade: Trimestral,
+2074,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+2075,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Anual,
+2076,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,
+2077,Categoria: Estudante,Pacote: Lutas,Periodicidade: Trimestral,Serviço: Armário Fixo
+2078,Categoria: Básico,Pacote: Musculação,Periodicidade: Anual,
+2079,Categoria: Plus,Pacote: Musculação,Periodicidade: Trimestral,Serviço: Acompanhamento Nutricional
+2080,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo
+2081,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+2082,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,
+2083,Categoria: Básico,Pacote: Musculação,Periodicidade: Mensal,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2084,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,
+2085,Categoria: Premium,Pacote: Musculação,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+2086,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Armário Fixo;Serviço: Personal Trainer;Serviço: Toalha e Kit Banho
+2087,Categoria: Plus,Pacote: Total,Periodicidade: Mensal,
+2088,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+2089,Categoria: Plus,Pacote: Aquático,Periodicidade: Mensal,
+2090,Categoria: Estudante,Pacote: Musculação + Funcional,Periodicidade: Anual,Serviço: Armário Fixo;Serviço: Toalha e Kit Banho
+2091,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Armário Fixo
+2092,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Personal Trainer
+2093,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional;Serviço: Personal Trainer
+2094,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,
+2095,Categoria: Premium,Pacote: Musculação + Funcional,Periodicidade: Mensal,Serviço: Acompanhamento Nutricional
+2096,Categoria: Básico,Pacote: Total,Periodicidade: Anual,
+2097,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,Serviço: Acompanhamento Nutricional;Serviço: Avaliação Física Mensal;Serviço: Personal Trainer
+2098,Categoria: Básico,Pacote: Lutas,Periodicidade: Semestral,
+2099,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,
+2100,Categoria: Básico,Pacote: Aquático,Periodicidade: Semestral,

@@ -1,0 +1,46 @@
+antecedente,consequente,suporte,confianca,lift
+Serviço: Avaliação Física Mensal,Categoria: Premium + Serviço: Personal Trainer,0.0252,0.4862,9.2
+Categoria: Premium + Serviço: Personal Trainer,Serviço: Avaliação Física Mensal,0.0252,0.4775,9.2
+Serviço: Avaliação Física Mensal,Serviço: Acompanhamento Nutricional + Serviço: Personal Trainer,0.0324,0.6239,9.04
+Serviço: Acompanhamento Nutricional + Serviço: Personal Trainer,Serviço: Avaliação Física Mensal,0.0324,0.469,9.04
+Serviço: Avaliação Física Mensal,Serviço: Personal Trainer,0.0519,1.0,8.43
+Categoria: Premium + Serviço: Avaliação Física Mensal,Serviço: Personal Trainer,0.0252,1.0,8.43
+Pacote: Musculação + Serviço: Avaliação Física Mensal,Serviço: Personal Trainer,0.021,1.0,8.43
+Periodicidade: Mensal + Serviço: Avaliação Física Mensal,Serviço: Personal Trainer,0.0267,1.0,8.43
+Serviço: Acompanhamento Nutricional + Serviço: Avaliação Física Mensal,Serviço: Personal Trainer,0.0324,1.0,8.43
+Serviço: Personal Trainer,Serviço: Avaliação Física Mensal,0.0519,0.4378,8.43
+Serviço: Avaliação Física Mensal,Periodicidade: Mensal + Serviço: Personal Trainer,0.0267,0.5138,8.17
+Periodicidade: Mensal + Serviço: Personal Trainer,Serviço: Avaliação Física Mensal,0.0267,0.4242,8.17
+Pacote: Musculação + Serviço: Personal Trainer,Serviço: Avaliação Física Mensal,0.021,0.4151,8.0
+Serviço: Avaliação Física Mensal,Pacote: Musculação + Serviço: Personal Trainer,0.021,0.4037,8.0
+Serviço: Toalha e Kit Banho,Pacote: Musculação + Serviço: Armário Fixo,0.039,0.497,7.91
+Pacote: Musculação + Serviço: Armário Fixo,Serviço: Toalha e Kit Banho,0.039,0.6212,7.91
+Serviço: Toalha e Kit Banho,Categoria: Premium + Serviço: Armário Fixo,0.0286,0.3636,7.56
+Categoria: Premium + Serviço: Armário Fixo,Serviço: Toalha e Kit Banho,0.0286,0.5941,7.56
+Serviço: Toalha e Kit Banho,Serviço: Armário Fixo,0.0786,1.0,7.09
+Categoria: Básico + Serviço: Toalha e Kit Banho,Serviço: Armário Fixo,0.0219,1.0,7.09
+Categoria: Premium + Serviço: Toalha e Kit Banho,Serviço: Armário Fixo,0.0286,1.0,7.09
+Pacote: Musculação + Serviço: Toalha e Kit Banho,Serviço: Armário Fixo,0.039,1.0,7.09
+Periodicidade: Mensal + Serviço: Toalha e Kit Banho,Serviço: Armário Fixo,0.0338,1.0,7.09
+Serviço: Armário Fixo,Serviço: Toalha e Kit Banho,0.0786,0.5574,7.09
+Periodicidade: Mensal + Serviço: Armário Fixo,Serviço: Toalha e Kit Banho,0.0338,0.5,6.36
+Serviço: Toalha e Kit Banho,Periodicidade: Mensal + Serviço: Armário Fixo,0.0338,0.4303,6.36
+Categoria: Básico + Serviço: Armário Fixo,Serviço: Toalha e Kit Banho,0.0219,0.4894,6.23
+Categoria: Premium + Serviço: Acompanhamento Nutricional,Serviço: Personal Trainer,0.0305,0.7273,6.13
+Serviço: Personal Trainer,Periodicidade: Mensal + Serviço: Acompanhamento Nutricional,0.0371,0.3133,4.41
+Periodicidade: Mensal + Serviço: Acompanhamento Nutricional,Serviço: Personal Trainer,0.0371,0.5235,4.41
+Pacote: Musculação + Serviço: Acompanhamento Nutricional,Serviço: Personal Trainer,0.0314,0.5077,4.28
+Serviço: Avaliação Física Mensal,Serviço: Acompanhamento Nutricional,0.0324,0.6239,4.06
+Serviço: Avaliação Física Mensal + Serviço: Personal Trainer,Serviço: Acompanhamento Nutricional,0.0324,0.6239,4.06
+Pacote: Musculação + Serviço: Personal Trainer,Serviço: Acompanhamento Nutricional,0.0314,0.6226,4.05
+Periodicidade: Mensal + Serviço: Personal Trainer,Serviço: Acompanhamento Nutricional,0.0371,0.5909,3.84
+Serviço: Personal Trainer,Serviço: Acompanhamento Nutricional,0.069,0.5823,3.79
+Serviço: Acompanhamento Nutricional,Serviço: Personal Trainer,0.069,0.4489,3.79
+Categoria: Premium + Serviço: Personal Trainer,Serviço: Acompanhamento Nutricional,0.0305,0.5766,3.75
+Categoria: Premium + Periodicidade: Mensal,Serviço: Personal Trainer,0.031,0.3963,3.34
+Categoria: Premium + Pacote: Musculação,Serviço: Personal Trainer,0.0243,0.3669,3.09
+Categoria: Premium,Serviço: Personal Trainer,0.0529,0.3663,3.09
+Categoria: Premium + Pacote: Musculação,Serviço: Armário Fixo,0.0243,0.3669,2.6
+Categoria: Premium + Periodicidade: Mensal,Serviço: Armário Fixo,0.0276,0.3537,2.51
+Categoria: Premium,Serviço: Armário Fixo,0.0481,0.3333,2.36
+Categoria: Premium + Periodicidade: Mensal,Serviço: Acompanhamento Nutricional,0.0248,0.3171,2.06
