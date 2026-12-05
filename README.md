@@ -99,3 +99,26 @@ mudanças de status e de endereço (SCD tipo 2 em `dw.dim_aluno`).
 | Tempo OLTP x estrela x floco | `sql/olap/02_comparacao_tempo.sql` |
 | Mineração (Apriori) | `mineracao/apriori.py`, `base_cestas.csv`, `regras.csv` |
 | Demonstração (JPA → DW) | `sql/dw/12_demo_incremental.sql` |
+
+
+## Etapa 3: relatório e apresentação
+
+| Entregável do enunciado | Onde está |
+| --- | --- |
+| Relatório técnico em PDF, com as questões respondidas | `docs/relatorio/Relatorio_Final.pdf` (fontes em `docs/relatorio/*.md`) |
+| Diagrama UML de classes | `docs/uml_classes.md` |
+| Modelo relacional OLTP | `docs/modelo_relacional.md` e `sql/ddl_oltp.sql` |
+| Modelos estrela e floco de neve | `docs/modelo_estrela.md`, `docs/modelo_floco.md` |
+| Evidências de execução | `docs/evidencias/` (gerar com `scripts/coletar_evidencias.ps1`) |
+| Resultados da mineração | `mineracao/base_cestas.csv`, `itemsets.csv`, `regras.csv` |
+| Roteiro dos slides e da demonstração | `docs/apresentacao/` |
+| Ata de participação | `docs/ata_participacao.md` (versão assinada entregue no AVA) |
+
+### Questões de fixação
+
+| Questões | Arquivo |
+| --- | --- |
+| 1 a 6 (ORM, JPA, Hibernate) | `docs/relatorio/07_questoes_orm.md` |
+| 7 e 10 (DW e chaves substitutas) | `docs/relatorio/09_questoes_etl.md` |
+| 8 e 9 (granularidade, estrela x floco) | `docs/relatorio/08_questoes_modelagem.md` |
+| 11 a 13 (OLTP x OLAP, operações OLAP, regras) | `docs/relatorio/10_questoes_olap.md` |
