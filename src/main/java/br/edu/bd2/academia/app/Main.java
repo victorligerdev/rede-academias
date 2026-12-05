@@ -2,13 +2,17 @@ package br.edu.bd2.academia.app;
 
 import br.edu.bd2.academia.carga.CargaDados;
 import br.edu.bd2.academia.dao.AlunoDAO;
+import br.edu.bd2.academia.dao.MatriculaDAO;
 import br.edu.bd2.academia.dao.PlanoDAO;
 import br.edu.bd2.academia.model.Aluno;
 import br.edu.bd2.academia.model.CategoriaPlano;
 import br.edu.bd2.academia.model.Endereco;
+import br.edu.bd2.academia.model.Matricula;
 import br.edu.bd2.academia.model.Plano;
+import br.edu.bd2.academia.model.Unidade;
 import br.edu.bd2.academia.model.enums.Periodicidade;
 import br.edu.bd2.academia.model.enums.Sexo;
+import br.edu.bd2.academia.model.enums.StatusMatricula;
 import br.edu.bd2.academia.util.JPAUtil;
 
 import javax.persistence.EntityManager;
@@ -59,6 +63,7 @@ public class Main {
             System.out.println("4 - Consultas Criteria (1 a 3)");
             System.out.println("5 - Carga de dados");
             System.out.println("6 - Totais do banco");
+            System.out.println("7 - Cadastrar matrícula");
             System.out.println("0 - Sair");
             try {
                 switch (lerInt("Opção: ")) {
@@ -78,6 +83,7 @@ public class Main {
                         if (lerTexto("Isso APAGA todos os dados. Confirma (s/n)? ").equalsIgnoreCase("s")) recarregar(em);
                         break;
                     case 6: totais(em); break;
+                    case 7: cadastrarMatricula(em); break;
                     case 0: return;
                     default: System.out.println("Opção inválida.");
                 }
@@ -256,6 +262,47 @@ public class Main {
         totais(em);
     }
 
+    private static void cadastrarMatricula(EntityManager em) {
+        em.clear();
+        Aluno aluno = new AlunoDAO(em).buscarPorId(lerLong("Id do aluno: "));
+        if (aluno == null) {
+            System.out.println("Aluno não encontrado.");
+            return;
+        }
+        Plano plano = new PlanoDAO(em).buscarPorId(lerLong("Id do plano ativo: "));
+        if (plano == null || !plano.isAtivo()) {
+            System.out.println("Plano ativo não encontrado.");
+            return;
+        }
+        Unidade unidade = em.find(Unidade.class, lerLong("Id da unidade: "));
+        if (unidade == null) {
+            System.out.println("Unidade não encontrada.");
+            return;
+        }
+
+        LocalDate hoje = LocalDate.now();
+        BigDecimal valor = plano.getValorTotal();
+        Matricula matricula = new Matricula();
+        matricula.setAluno(aluno);
+        matricula.setPlano(plano);
+        matricula.setUnidade(unidade);
+        matricula.setDataMatricula(hoje);
+        matricula.setDataInicio(hoje);
+        matricula.setDataFim(hoje.plusMonths(plano.getPeriodicidade().getMeses()).minusDays(1));
+        matricula.setStatus(StatusMatricula.ATIVA);
+        matricula.setValorBruto(valor);
+        matricula.setValorLiquido(valor);
+
+        System.out.printf("%s | %s | %s | R$ %s%n",
+                aluno.getNome(), plano.getNome(), unidade.getNome(), valor);
+        if (!lerTexto("Confirmar matrícula (s/n)? ").equalsIgnoreCase("s")) {
+            System.out.println("Cadastro cancelado.");
+            return;
+        }
+        new MatriculaDAO(em).salvar(matricula);
+        System.out.println("Matrícula salva com id " + matricula.getId());
+    }
+
     private static void totais(EntityManager em) {
         String[] entidades = {"Unidade", "Funcionario", "Aluno", "FichaMedica", "Modalidade", "CategoriaPlano", "Plano", "ServicoAdicional", "Matricula", "Pagamento"};
         System.out.println("Totais no banco:");
@@ -283,7 +330,12 @@ public class Main {
         }
     }
 
-    private static Long lerLong(String rotulo) { return (long) lerInt(rotulo); }
+    private static Long lerLong(String rotulo) {
+        while (true) {
+            try { return Long.parseLong(lerTexto(rotulo)); }
+            catch (NumberFormatException e) { System.out.println("Digite um número."); }
+        }
+    }
 
     private static LocalDate lerData(String rotulo) {
         while (true) {
