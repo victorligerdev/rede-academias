@@ -75,7 +75,7 @@ mudanças de status e de endereço (SCD tipo 2 em `dw.dim_aluno`).
 ### Modelagem
 
 - **Granularidade:** uma linha por matrícula (um plano vendido a um aluno, numa unidade, numa data).
-- **Fato:** `dw.fato_matricula`, com 9 medidas (2 derivadas) e a matrícula como dimensão degenerada.
+- **Fato:** `dw.fato_matricula`, com 10 medidas (8 de base e 2 derivadas) e a matrícula como dimensão degenerada.
 - **Dimensões:** Tempo, Aluno (SCD 2), Plano, Unidade e Consultor, mais Serviço via tabela ponte.
 - **Floco de neve:** Aluno/Unidade → Cidade → Estado e Plano → Categoria.
 - Diagramas: [docs/modelo_estrela.md](docs/modelo_estrela.md) e [docs/modelo_floco.md](docs/modelo_floco.md).
@@ -110,7 +110,7 @@ mudanças de status e de endereço (SCD tipo 2 em `dw.dim_aluno`).
 | Modelo relacional OLTP | `docs/modelo_relacional.md` e `sql/ddl_oltp.sql` |
 | Modelos estrela e floco de neve | `docs/modelo_estrela.md`, `docs/modelo_floco.md` |
 | Evidências de execução | `docs/evidencias/` (gerar com `scripts/coletar_evidencias.ps1`) |
-| Resultados da mineração | `mineracao/base_cestas.csv`, `itemsets.csv`, `regras.csv` |
+| Resultados da mineração | `mineracao/base_cestas.csv`, `regras.csv` (saída completa em `docs/evidencias/05_mineracao.txt`) |
 | Roteiro dos slides e da demonstração | `docs/apresentacao/` |
 | Ata de participação | `docs/ata_participacao.md` (versão assinada entregue no AVA) |
 

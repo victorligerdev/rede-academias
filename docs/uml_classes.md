@@ -1,4 +1,4 @@
-# Diagrama UML de classes (pacote `br.edu.bd2.academia.modelo`)
+# Diagrama UML de classes (pacote `br.edu.bd2.academia.model`)
 
 11 entidades, 1 classe embutível (`Endereco`) e 6 enums. Getters e setters
 omitidos. O GitHub desenha o diagrama abaixo.

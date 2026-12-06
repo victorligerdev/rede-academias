@@ -18,12 +18,12 @@ uma unidade, por um consultor, em uma data. Justificativa:
    serviços, eles ficam na tabela ponte, e a fato guarda qtd_servicos e
    valor_servicos já somados.
 4. As parcelas ficaram de fora de propósito. Elas têm outro grão (uma linha
-   por parcela, cerca de [4.905] linhas) e outras datas (vencimento e
+   por parcela, cerca de 4.905 linhas) e outras datas (vencimento e
    pagamento). Misturá-las com a matrícula repetiria o valor da matrícula em
    cada parcela e faria somas erradas. O caminho certo seria uma segunda fato,
    `fato_pagamento`, compartilhando as dimensões.
 
-Com isso a fato tem [2.100] linhas, uma por matrícula do OLTP, o que a
+Com isso a fato tem 2.100 linhas, uma por matrícula do OLTP, o que a
 validação confirma comparando as contagens e a soma do valor líquido nos três
 modelos (docs/evidencias/02_validacao_dw.txt).
 
@@ -64,16 +64,11 @@ depois de uma execução de aquecimento, junto com a mesma pergunta no OLTP:
 
 | Modelo | Tabelas | Junções | Tempo médio (ms) |
 | --- | --- | --- | --- |
-| OLTP | matricula, unidade, plano, categoria_plano | 3 + EXTRACT(YEAR) na data | [preencher] |
-| Estrela | fato, tempo, unidade, plano | 3 | [preencher] |
-| Floco de neve | fato, tempo, unidade, cidade, estado, plano, categoria | 6 | [preencher] |
+| OLTP | matricula, unidade, plano, categoria_plano | 3 + EXTRACT(YEAR) na data | 2,18 |
+| Estrela | fato, tempo, unidade, plano | 3 | 2,17 |
+| Floco de neve | fato, tempo, unidade, cidade, estado, plano, categoria | 6 | 2,69 |
 
-[Interpretem os números de vocês. Com cerca de 2.100 linhas, todas as tabelas
-cabem na memória e as diferenças são de frações de milissegundo; o esperado
-é o floco ser o mais lento pelas junções extras. Se o OLTP empatar ou ganhar,
-expliquem: com poucos dados o custo das junções quase não aparece, e a
-vantagem da estrela cresce com o volume, porque a fato é estreita e as
-dimensões são pequenas.]
+Com 2.100 linhas em cache, estrela e OLTP empataram, e o floco foi cerca de 24% mais lento por ter três junções a mais. A vantagem da estrela sobre o OLTP aparece com volumes maiores e com o OLTP recebendo gravações ao mesmo tempo.
 
 Conclusão da equipe: a estrela foi o modelo usado nas consultas OLAP porque dá
 o mesmo resultado com metade das junções e consultas mais legíveis. O floco

@@ -65,13 +65,13 @@ fato e a dimensão Serviço foi resolvida com a tabela ponte
 
 No modelo estrela, a fato fica no centro e cada dimensão é uma única tabela
 desnormalizada ligada diretamente a ela. Em `dw.dim_unidade`, por exemplo,
-cidade e UF são colunas da própria dimensão (Figura [N],
+cidade e UF são colunas da própria dimensão (Figura 2,
 `docs/modelo_estrela.md`).
 
 No floco de neve, as dimensões são normalizadas em hierarquias. No schema
 `dwf`, três dimensões foram quebradas: Aluno → Cidade → Estado, Unidade →
 Cidade → Estado (Cidade e Estado compartilhadas) e Plano → Categoria
-(Figura [N], `docs/modelo_floco.md`). O floco foi carregado a partir da estrela,
+(Figura 3, `docs/modelo_floco.md`). O floco foi carregado a partir da estrela,
 com as mesmas chaves substitutas, para que os dois tenham os mesmos números e a
 diferença fique só na estrutura.
 
@@ -87,5 +87,5 @@ diferença fique só na estrutura.
 
 Kimball e Ross (2013) recomendam a estrela como padrão e o floco apenas em
 casos específicos, porque o espaço economizado nas dimensões é pequeno perto
-do tamanho da fato. No trabalho, a dimensão Estado do floco tem [3] linhas e a
-Cidade [4]: a economia é desprezível, enquanto as junções dobram.
+do tamanho da fato. No trabalho, a dimensão Estado do floco tem 3 linhas e a
+Cidade 4: a economia é desprezível, enquanto as junções dobram.

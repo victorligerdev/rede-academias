@@ -1,18 +1,18 @@
 <!-- CAPA -->
-[NOME DA INSTITUIÇÃO]
-[CURSO]
+Universidade Católica do Salvador
+Engenharia de Software
 Banco de Dados II – 2ª Unidade
 
-[NOME DO INTEGRANTE 1] – Líder
-[NOME DO INTEGRANTE 2] – Arquiteto de dados
-[NOME DO INTEGRANTE 3] – Desenvolvedor ORM
-[NOME DO INTEGRANTE 4] – Engenheiro de ETL
-[NOME DO INTEGRANTE 5] – Analista de BI e mineração
+Victor Augusto Liger – Líder
+Victor Augusto Liger – Arquiteto de dados
+Eduardo Peçanha – Desenvolvedor ORM
+Davi Goes – Engenheiro de ETL
+Arthur Marques – Analista de BI e mineração
 
 REDE DE ACADEMIAS VÉRTICE:
 DO SISTEMA TRANSACIONAL COM JPA/HIBERNATE AO DATA WAREHOUSE
 
-[CIDADE]
+Salvador
 2026
 
 <!-- FOLHA DE ROSTO -->
@@ -86,12 +86,12 @@ escrever consultas JPQL e Criteria; diferenciar OLTP e OLAP; projetar os modelos
 estrela e floco de neve; implementar o ETL e as operações OLAP; e aplicar e
 interpretar uma técnica de mineração.
 
-O sistema foi construído em duas etapas, registradas em 36 commits no
+O sistema foi construído em duas etapas, registradas em commits no
 repositório Git da equipe https://github.com/victorligerdev/rede-academias:
 
 - Etapa 1 (OLTP): Java 8, JPA 2.1, Hibernate 5.2.10.Final, PostgreSQL e
   Maven, com menu de console para CRUD de alunos e planos e uma classe de carga
-  que gera [767] alunos, 100 planos, 5 unidades, [2.100] matrículas e [4.905]
+  que gera 767 alunos, 100 planos, 5 unidades, 2.100 matrículas e 4.905
   parcelas com semente fixa.
 - Etapa 2 (DW): schemas `stg` (staging e procedures), `dw` (estrela) e `dwf`
   (floco de neve) no mesmo banco, ETL em PL/pgSQL, 10 consultas OLAP,

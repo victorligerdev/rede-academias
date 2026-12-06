@@ -16,11 +16,11 @@ carga com contagens antes e depois, manteve o histórico de endereço do aluno c
 SCD tipo 2 e passou a trazer só o que mudou nas execuções seguintes. A
 comparação entre estrela (3 junções) e floco de neve (6 junções) confirmou na
 prática o que a literatura descreve: o floco economiza redundância, mas cobra
-em junções [e em tempo: preencher com os números do commit 50].
+em junções e em tempo (cerca de 24% mais lento).
 
 A mineração por regras de associação encontrou um padrão útil para a área
 comercial: quem contrata personal trainer tende a contratar avaliação física
-mensal (lift [7,5]), o que sugere vender os dois serviços em pacote.
+mensal (lift 8,43), o que sugere vender os dois serviços em pacote.
 
 Como limitações, os dados são sintéticos (gerados pela classe CargaDados com
 semente fixa), o que torna as correlações encontradas reflexo das regras de
@@ -38,8 +38,7 @@ inteligência artificial generativa (Claude, da Anthropic) nas seguintes partes 
 - geração inicial do código Java da Etapa 1 e dos scripts SQL e Python da
   Etapa 2, depois executados, testados e ajustados pela equipe;
 - rascunho do plano de commits e dos textos deste relatório, revisados e
-  complementados pela equipe com os resultados da própria execução;
-- [outras partes, se houver].
+  complementados pela equipe com os resultados da própria execução.
 
 Todos os integrantes leram e executaram o código entregue e respondem por ele
 na arguição. Os números apresentados (contagens, tempos, regras) vêm da
