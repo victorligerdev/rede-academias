@@ -1,0 +1,113 @@
+# Evidencia: comparacao de tempo OLTP x estrela x floco
+# Gerado em: 2026-12-07 00:47:23
+# Comando: psql -f sql/olap/02_comparacao_tempo.sql
+
+SET
+BEGIN
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+== Conciliação da receita nos três modelos ==
+psql:sql/olap/02_comparacao_tempo.sql:57: NOTICE:  Receitas equivalentes após a padronização de UF e categoria do ETL.
+DO
+== Plano de execução: OLTP ==
+                                                                                                                                                                                                                                                               QUERY PLAN                                                                                                                                                                                                                                                                
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual time=4.636..4.655 rows=42 loops=1)
+   Group Key: COALESCE(NULLIF(upper(btrim((u.uf)::text)), ''::text), 'NI'::text), CASE WHEN (((c.nome)::text IS NULL) OR (btrim((c.nome)::text) = ''::text)) THEN 'Não informado'::text WHEN ((btrim((c.nome)::text) = upper(btrim((c.nome)::text))) OR (btrim((c.nome)::text) = lower(btrim((c.nome)::text)))) THEN initcap(regexp_replace(btrim((c.nome)::text), '\s+'::text, ' '::text, 'g'::text)) ELSE regexp_replace(btrim((c.nome)::text), '\s+'::text, ' '::text, 'g'::text) END, (EXTRACT(year FROM m.data_matricula))::integer
+   Batches: 1  Memory Usage: 145kB
+   ->  Hash Join (actual time=0.169..4.134 rows=2100 loops=1)
+         Hash Cond: (p.categoria_id = c.id)
+         ->  Hash Join (actual time=0.147..1.004 rows=2100 loops=1)
+               Hash Cond: (m.plano_id = p.id)
+               ->  Hash Join (actual time=0.014..0.626 rows=2100 loops=1)
+                     Hash Cond: (m.unidade_id = u.id)
+                     ->  Seq Scan on matricula m (actual time=0.004..0.136 rows=2100 loops=1)
+                     ->  Hash (actual time=0.004..0.005 rows=5 loops=1)
+                           Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                           ->  Seq Scan on unidade u (actual time=0.003..0.004 rows=5 loops=1)
+               ->  Hash (actual time=0.128..0.128 rows=100 loops=1)
+                     Buckets: 1024  Batches: 1  Memory Usage: 13kB
+                     ->  Seq Scan on plano p (actual time=0.002..0.115 rows=100 loops=1)
+         ->  Hash (actual time=0.007..0.008 rows=5 loops=1)
+               Buckets: 1024  Batches: 1  Memory Usage: 9kB
+               ->  Seq Scan on categoria_plano c (actual time=0.005..0.005 rows=5 loops=1)
+ Planning Time: 0.368 ms
+ Execution Time: 4.714 ms
+(21 rows)
+
+== Plano de execução: estrela ==
+                                             QUERY PLAN                                             
+----------------------------------------------------------------------------------------------------
+ HashAggregate (actual time=3.282..3.336 rows=42 loops=1)
+   Group Key: (u.uf)::text, (p.categoria)::text, (t.ano)::integer
+   Batches: 1  Memory Usage: 145kB
+   ->  Hash Join (actual time=0.401..2.567 rows=2100 loops=1)
+         Hash Cond: (f.sk_plano = p.sk_plano)
+         ->  Hash Join (actual time=0.363..1.942 rows=2100 loops=1)
+               Hash Cond: (f.sk_unidade = u.sk_unidade)
+               ->  Hash Join (actual time=0.352..1.618 rows=2100 loops=1)
+                     Hash Cond: (f.sk_tempo = t.sk_tempo)
+                     ->  Seq Scan on fato_matricula f (actual time=0.003..0.205 rows=2100 loops=1)
+                     ->  Hash (actual time=0.344..0.345 rows=1461 loops=1)
+                           Buckets: 2048  Batches: 1  Memory Usage: 74kB
+                           ->  Seq Scan on dim_tempo t (actual time=0.005..0.174 rows=1461 loops=1)
+               ->  Hash (actual time=0.006..0.007 rows=5 loops=1)
+                     Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                     ->  Seq Scan on dim_unidade u (actual time=0.003..0.004 rows=5 loops=1)
+         ->  Hash (actual time=0.031..0.032 rows=100 loops=1)
+               Buckets: 1024  Batches: 1  Memory Usage: 13kB
+               ->  Seq Scan on dim_plano p (actual time=0.007..0.018 rows=100 loops=1)
+ Planning Time: 0.422 ms
+ Execution Time: 3.409 ms
+(21 rows)
+
+== Plano de execução: floco de neve ==
+                                                                        QUERY PLAN                                                                        
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual time=3.213..3.232 rows=42 loops=1)
+   Group Key: (e.uf)::text, (cat.nome)::text, (t.ano)::integer
+   Batches: 1  Memory Usage: 145kB
+   ->  Hash Join (actual time=0.328..2.645 rows=2100 loops=1)
+         Hash Cond: (ci.sk_estado = e.sk_estado)
+         ->  Hash Join (actual time=0.309..2.046 rows=2100 loops=1)
+               Hash Cond: (u.sk_cidade = ci.sk_cidade)
+               ->  Hash Join (actual time=0.302..1.767 rows=2100 loops=1)
+                     Hash Cond: (f.sk_unidade = u.sk_unidade)
+                     ->  Hash Join (actual time=0.293..1.480 rows=2100 loops=1)
+                           Hash Cond: (f.sk_tempo = t.sk_tempo)
+                           ->  Hash Join (actual time=0.065..0.876 rows=2100 loops=1)
+                                 Hash Cond: (f.sk_plano = p.sk_plano)
+                                 ->  Seq Scan on fato_matricula f (actual time=0.002..0.170 rows=2100 loops=1)
+                                 ->  Hash (actual time=0.056..0.058 rows=100 loops=1)
+                                       Buckets: 1024  Batches: 1  Memory Usage: 13kB
+                                       ->  Nested Loop (actual time=0.013..0.047 rows=100 loops=1)
+                                             ->  Seq Scan on dim_plano p (actual time=0.003..0.009 rows=100 loops=1)
+                                             ->  Memoize (actual time=0.000..0.000 rows=1 loops=100)
+                                                   Cache Key: p.sk_categoria
+                                                   Cache Mode: logical
+                                                   Hits: 95  Misses: 5  Evictions: 0  Overflows: 0  Memory Usage: 1kB
+                                                   ->  Index Scan using dim_categoria_pkey on dim_categoria cat (actual time=0.002..0.002 rows=1 loops=5)
+                                                         Index Cond: (sk_categoria = p.sk_categoria)
+                           ->  Hash (actual time=0.223..0.224 rows=1461 loops=1)
+                                 Buckets: 2048  Batches: 1  Memory Usage: 74kB
+                                 ->  Seq Scan on dim_tempo t (actual time=0.003..0.109 rows=1461 loops=1)
+                     ->  Hash (actual time=0.004..0.004 rows=5 loops=1)
+                           Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                           ->  Seq Scan on dim_unidade u (actual time=0.003..0.003 rows=5 loops=1)
+               ->  Hash (actual time=0.004..0.005 rows=4 loops=1)
+                     Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                     ->  Seq Scan on dim_cidade ci (actual time=0.003..0.003 rows=4 loops=1)
+         ->  Hash (actual time=0.011..0.011 rows=3 loops=1)
+               Buckets: 1024  Batches: 1  Memory Usage: 9kB
+               ->  Seq Scan on dim_estado e (actual time=0.008..0.008 rows=3 loops=1)
+ Planning Time: 1.154 ms
+ Execution Time: 3.325 ms
+(38 rows)
+
+== Tempo médio de 50 execuções por modelo ==
+psql:sql/olap/02_comparacao_tempo.sql:87: NOTICE:  oltp: 5.773 ms (média de 50 execuções)
+psql:sql/olap/02_comparacao_tempo.sql:87: NOTICE:  estrela: 2.189 ms (média de 50 execuções)
+DO
+psql:sql/olap/02_comparacao_tempo.sql:87: NOTICE:  floco: 2.993 ms (média de 50 execuções)
+ROLLBACK

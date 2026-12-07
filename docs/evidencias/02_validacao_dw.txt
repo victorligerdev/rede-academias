@@ -1,0 +1,83 @@
+# Evidencia: validacao da carga do DW
+# Gerado em: 2026-12-07 00:47:22
+# Comando: psql -f sql/dw/11_validacao.sql
+
+SET
+== 1. Contagem de linhas antes/depois da última execução ==
+    etapa    |           tabela           | linhas_antes | linhas_depois | inseridas 
+-------------+----------------------------+--------------+---------------+-----------
+ 1-extracao  | stg.aluno                  |            0 |           767 |       767
+ 1-extracao  | stg.consultor              |            0 |            35 |        35
+ 1-extracao  | stg.matricula              |            0 |          2100 |      2100
+ 1-extracao  | stg.matricula_servico      |            0 |          1142 |      1142
+ 1-extracao  | stg.plano                  |            0 |           100 |       100
+ 1-extracao  | stg.servico                |            0 |             5 |         5
+ 1-extracao  | stg.unidade                |            0 |             5 |         5
+ 2-dimensoes | dw.dim_aluno               |            0 |           767 |       767
+ 2-dimensoes | dw.dim_consultor           |            1 |            36 |        35
+ 2-dimensoes | dw.dim_plano               |            0 |           100 |       100
+ 2-dimensoes | dw.dim_servico             |            0 |             5 |         5
+ 2-dimensoes | dw.dim_tempo               |         1461 |          1461 |         0
+ 2-dimensoes | dw.dim_unidade             |            0 |             5 |         5
+ 3-fato      | dw.fato_matricula          |            0 |          2100 |      2100
+ 3-fato      | dw.ponte_matricula_servico |            0 |          1142 |      1142
+ 4-floco     | dwf.dim_aluno              |            0 |           767 |       767
+ 4-floco     | dwf.dim_categoria          |            0 |             5 |         5
+ 4-floco     | dwf.dim_cidade             |            0 |             4 |         4
+ 4-floco     | dwf.dim_consultor          |            0 |            36 |        36
+ 4-floco     | dwf.dim_estado             |            0 |             3 |         3
+ 4-floco     | dwf.dim_plano              |            0 |           100 |       100
+ 4-floco     | dwf.dim_tempo              |            0 |          1461 |      1461
+ 4-floco     | dwf.dim_unidade            |            0 |             5 |         5
+ 4-floco     | dwf.fato_matricula         |            0 |          2100 |      2100
+(24 rows)
+
+== 2. Histórico de execuções ==
+ id_execucao |  tipo   |           inicio           |            fim             | ultimo_id_matricula 
+-------------+---------+----------------------------+----------------------------+---------------------
+           1 | INICIAL | 2026-12-07 02:45:27.202046 | 2026-12-07 02:45:27.461468 |                2100
+(1 row)
+
+== 3. OLTP x DW: quantidade e valores devem bater ==
+         item         |    oltp    |  estrela   |   floco    
+----------------------+------------+------------+------------
+ matrículas           |       2100 |       2100 |       2100
+ valor líquido total  | 1208522.84 | 1208522.84 | 1208522.84
+ serviços contratados |       1142 |       1142 |           
+ alunos distintos     |        767 |        767 |        767
+(4 rows)
+
+== 4. Status por matrícula: OLTP x DW (diferenças devem ser 0) ==
+ divergencias 
+--------------
+            0
+(1 row)
+
+== 5. Medidas derivadas consistentes ==
+ bruto_inconsistente | liquido_inconsistente | plano_sem_valor 
+---------------------+-----------------------+-----------------
+                   0 |                     0 |               0
+(1 row)
+
+== 6. SCD tipo 2: no máximo UMA versão atual por aluno ==
+ alunos_com_erro_de_versao | alunos_com_historico 
+---------------------------+----------------------
+                         0 |                    0
+(1 row)
+
+ id_origem | sk_aluno | bairro | cidade | uf | data_inicio | data_fim | atual 
+-----------+----------+--------+--------+----+-------------+----------+-------
+(0 rows)
+
+== 7. Tratamento de nulos: membros "Não informado" ==
+ matriculas_sem_consultor | alunos_sem_nascimento 
+--------------------------+-----------------------
+                        0 |                     0
+(1 row)
+
+== 8. Período coberto (pelo menos 2 anos) ==
+ primeira_matricula | ultima_matricula | anos_distintos 
+--------------------+------------------+----------------
+ 2024-11-04         | 2026-11-12       |              3
+(1 row)
+

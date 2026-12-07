@@ -1,0 +1,247 @@
+# Evidencia: totais do OLTP e consultas JPA
+# Gerado em: 2026-12-07 00:47:21
+# Comando: psql (totais) + mvn exec:java -Dexec.args=consultas
+
+== Totais do banco (OLTP) ==
+     entidade     | total 
+------------------+-------
+ Unidade          |     5
+ Funcionario      |    35
+ Aluno            |   767
+ FichaMedica      |   646
+ Modalidade       |    10
+ CategoriaPlano   |     5
+ Plano            |   100
+ ServicoAdicional |     5
+ Matricula        |  2100
+ Pagamento        |  4905
+(10 rows)
+
+
+== Consultas JPQL 1 a 10 e Criteria 1 a 3 ==
+Dec 07, 2026 12:47:19 AM org.hibernate.jpa.internal.util.LogHelper logPersistenceUnitInformation
+INFO: HHH000204: Processing PersistenceUnitInfo [
+	name: academiaPU
+	...]
+Dec 07, 2026 12:47:19 AM org.hibernate.Version logVersion
+INFO: HHH000412: Hibernate Core {5.2.10.Final}
+Dec 07, 2026 12:47:19 AM org.hibernate.cfg.Environment <clinit>
+INFO: HHH000206: hibernate.properties not found
+Dec 07, 2026 12:47:19 AM org.hibernate.annotations.common.reflection.java.JavaReflectionManager <clinit>
+INFO: HCANN000001: Hibernate Commons Annotations {5.0.1.Final}
+Dec 07, 2026 12:47:19 AM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl configure
+WARN: HHH10001002: Using Hibernate built-in connection pool (not for production use!)
+Dec 07, 2026 12:47:19 AM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001005: using driver [org.postgresql.Driver] at URL [jdbc:postgresql://localhost:5432/academia]
+Dec 07, 2026 12:47:19 AM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001001: Connection properties: {user=postgres, password=****}
+Dec 07, 2026 12:47:19 AM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl buildCreator
+INFO: HHH10001003: Autocommit mode: false
+Dec 07, 2026 12:47:19 AM org.hibernate.engine.jdbc.connections.internal.PooledConnections <init>
+INFO: HHH000115: Hibernate connection pool size: 20 (min=1)
+Dec 07, 2026 12:47:20 AM org.hibernate.dialect.Dialect <init>
+INFO: HHH000400: Using dialect: org.hibernate.dialect.PostgreSQL95Dialect
+Dec 07, 2026 12:47:20 AM org.hibernate.engine.jdbc.env.internal.LobCreatorBuilderImpl useContextualLobCreation
+INFO: HHH000424: Disabling contextual LOB creation as createClob() method threw error : java.lang.reflect.InvocationTargetException
+Dec 07, 2026 12:47:20 AM org.hibernate.type.BasicTypeRegistry register
+INFO: HHH000270: Type registration [java.util.UUID] overrides previous : org.hibernate.type.UUIDBinaryType@6fd51d19
+Dec 07, 2026 12:47:21 AM org.hibernate.resource.transaction.backend.jdbc.internal.DdlTransactionIsolatorNonJtaImpl getIsolatedConnection
+INFO: HHH10001501: Connection obtained from JdbcConnectionAccess [org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess@74df3d39] for (non-JTA) DDL execution was not in auto-commit mode; the Connection 'local transaction' will be committed and the Connection will be set into auto-commit mode.
+Dec 07, 2026 12:47:21 AM org.hibernate.hql.internal.QueryTranslatorFactoryInitiator initiateService
+INFO: HHH000397: Using ASTQueryTranslatorFactory
+
+=== JPQL Q1 ===
+Muscula��o           310 alunos
+Funcional            201 alunos
+Spinning             145 alunos
+Jiu-Jitsu            109 alunos
+Muay Thai            109 alunos
+Hidrogin�stica       105 alunos
+Nata��o              105 alunos
+Yoga                 53 alunos
+Pilates              53 alunos
+Dan�a                53 alunos
+
+=== JPQL Q2 ===
+br.edu.bd2.academia.model.Matricula@d15e80c
+br.edu.bd2.academia.model.Matricula@1bab7d11
+br.edu.bd2.academia.model.Matricula@44749c2c
+br.edu.bd2.academia.model.Matricula@9c43a43
+br.edu.bd2.academia.model.Matricula@12e894a9
+br.edu.bd2.academia.model.Matricula@52511679
+br.edu.bd2.academia.model.Matricula@5de9bd7d
+br.edu.bd2.academia.model.Matricula@57210766
+br.edu.bd2.academia.model.Matricula@4a2ec613
+br.edu.bd2.academia.model.Matricula@20b35cac
+br.edu.bd2.academia.model.Matricula@62b43781
+br.edu.bd2.academia.model.Matricula@50e5139a
+br.edu.bd2.academia.model.Matricula@76cd0fb
+
+=== JPQL Q3 ===
+V�rtice Ponta Negra       563 matr�culas R$ 319863.66
+V�rtice Tirol             442 matr�culas R$ 241566.03
+V�rtice Recife            388 matr�culas R$ 231679.40
+V�rtice Jo�o Pessoa       327 matr�culas R$ 212593.71
+
+=== JPQL Q4 ===
+BAS-MUS-MEN  B�sico Muscula��o Mensal                 74 matr�culas R$ 8360.41
+BAS-MFU-MEN  B�sico Muscula��o + Funcional Mensal     39 matr�culas R$ 6169.74
+PRE-MUS-MEN  Premium Muscula��o Mensal                31 matr�culas R$ 8684.40
+PLU-MUS-MEN  Plus Muscula��o Mensal                   30 matr�culas R$ 4394.96
+BAS-AQU-MEN  B�sico Aqu�tico Mensal                   27 matr�culas R$ 3569.65
+COR-MUS-TRI  Corporativo Muscula��o Trimestral        25 matr�culas R$ 7920.82
+BAS-MUS-SEM  B�sico Muscula��o Semestral              25 matr�culas R$ 14664.93
+
+=== JPQL Q5 ===
+B�sico Total Mensal R$ 189.90
+B�sico Total Trimestral R$ 179.90
+B�sico Total Semestral R$ 170.90
+B�sico Total Anual R$ 151.90
+B�sico Lutas Mensal R$ 139.90
+B�sico Lutas Trimestral R$ 132.90
+B�sico Aqu�tico Mensal R$ 129.90
+B�sico Lutas Semestral R$ 125.90
+B�sico Aqu�tico Trimestral R$ 122.90
+Corporativo Total Mensal R$ 170.90
+Corporativo Total Trimestral R$ 161.90
+Corporativo Total Semestral R$ 153.90
+Corporativo Total Anual R$ 136.90
+Corporativo Lutas Mensal R$ 125.90
+Corporativo Lutas Trimestral R$ 119.90
+Corporativo Aqu�tico Mensal R$ 116.90
+Corporativo Lutas Semestral R$ 112.90
+Corporativo Aqu�tico Trimestral R$ 110.90
+Estudante Total Mensal R$ 151.90
+Estudante Total Trimestral R$ 143.90
+Estudante Total Semestral R$ 136.90
+Estudante Total Anual R$ 121.90
+Estudante Lutas Mensal R$ 111.90
+Estudante Lutas Trimestral R$ 105.90
+Estudante Aqu�tico Mensal R$ 103.90
+Estudante Lutas Semestral R$ 100.90
+Estudante Aqu�tico Trimestral R$ 98.90
+Plus Total Mensal R$ 236.90
+Plus Total Trimestral R$ 225.90
+Plus Total Semestral R$ 213.90
+Plus Total Anual R$ 189.90
+Plus Lutas Mensal R$ 174.90
+Plus Lutas Trimestral R$ 165.90
+Plus Aqu�tico Mensal R$ 161.90
+Plus Lutas Semestral R$ 156.90
+Plus Aqu�tico Trimestral R$ 153.90
+Premium Total Mensal R$ 303.90
+Premium Total Trimestral R$ 288.90
+Premium Total Semestral R$ 272.90
+Premium Total Anual R$ 242.90
+Premium Lutas Mensal R$ 223.90
+Premium Lutas Trimestral R$ 212.90
+Premium Aqu�tico Mensal R$ 207.90
+Premium Lutas Semestral R$ 200.90
+Premium Aqu�tico Trimestral R$ 196.90
+
+=== JPQL Q6 ===
+Aluno[id=798, nome=Ana Ribeiro Pinheiro, cpf=644.885.918-76, cidade=Jo�o Pessoa]
+Aluno[id=796, nome=Andr� Almeida Batista, cpf=304.338.586-13, cidade=Recife]
+Aluno[id=795, nome=Andr� Rocha Bezerra, cpf=012.502.372-38, cidade=Mossor�]
+Aluno[id=790, nome=Bernardo Souza Fernandes, cpf=526.191.105-21, cidade=Jo�o Pessoa]
+Aluno[id=797, nome=Carlos Monteiro Gomes, cpf=739.287.534-52, cidade=Natal]
+Aluno[id=794, nome=Carolina Oliveira Teixeira, cpf=001.414.893-59, cidade=Natal]
+Aluno[id=788, nome=Carolina Rodrigues Costa, cpf=107.045.109-60, cidade=Mossor�]
+Aluno[id=792, nome=Gustavo Moura Carvalho, cpf=017.783.121-95, cidade=Jo�o Pessoa]
+Aluno[id=799, nome=Heitor Santos Correia, cpf=844.935.895-74, cidade=Jo�o Pessoa]
+Aluno[id=791, nome=Luana Oliveira Maia, cpf=276.832.225-34, cidade=Recife]
+Aluno[id=802, nome=Lucas Rodrigues Macedo, cpf=698.298.239-46, cidade=Natal]
+Aluno[id=800, nome=Paulo Gomes Queiroz, cpf=781.423.486-75, cidade=Natal]
+Aluno[id=793, nome=Paulo Lima Galv�o, cpf=869.179.592-19, cidade=Natal]
+Aluno[id=801, nome=Priscila Santos Almeida, cpf=224.572.498-48, cidade=Natal]
+Aluno[id=789, nome=Rodrigo Freitas Galv�o, cpf=416.032.138-05, cidade=Recife]
+
+=== JPQL Q7 ===
+br.edu.bd2.academia.model.Pagamento@17e2acf1
+br.edu.bd2.academia.model.Pagamento@4d8c9783
+br.edu.bd2.academia.model.Pagamento@28579b7f
+br.edu.bd2.academia.model.Pagamento@4217159a
+br.edu.bd2.academia.model.Pagamento@2e9e5295
+br.edu.bd2.academia.model.Pagamento@38643c6b
+br.edu.bd2.academia.model.Pagamento@4ba1db8b
+br.edu.bd2.academia.model.Pagamento@523f31f0
+br.edu.bd2.academia.model.Pagamento@20a75a34
+br.edu.bd2.academia.model.Pagamento@28ac4c57
+br.edu.bd2.academia.model.Pagamento@6d94b74a
+br.edu.bd2.academia.model.Pagamento@16670e99
+br.edu.bd2.academia.model.Pagamento@203362f6
+br.edu.bd2.academia.model.Pagamento@e8eb3af
+br.edu.bd2.academia.model.Pagamento@5ef09993
+
+=== JPQL Q8 ===
+br.edu.bd2.academia.model.Matricula@c42d358
+br.edu.bd2.academia.model.Matricula@4e9c3532
+br.edu.bd2.academia.model.Matricula@6b28cf50
+br.edu.bd2.academia.model.Matricula@2aa6c021
+br.edu.bd2.academia.model.Matricula@2258e22b
+br.edu.bd2.academia.model.Matricula@63677415
+br.edu.bd2.academia.model.Matricula@57609072
+br.edu.bd2.academia.model.Matricula@424b95f9
+br.edu.bd2.academia.model.Matricula@3d6f6650
+br.edu.bd2.academia.model.Matricula@62a07396
+
+=== JPQL Q9 ===
+PIX             674 parcelas R$ 398941.53
+CARTAO_CREDITO  1889 parcelas R$ 342379.33
+CARTAO_DEBITO   810 parcelas R$ 149076.44
+BOLETO          634 parcelas R$ 114784.11
+DINHEIRO        124 parcelas R$ 71240.31
+
+=== JPQL Q10 ===
+Patr�cia Bezerra Queiroz     V�rtice Ponta Negra      284 matr�culas   R$   161,206.95
+Gustavo Nascimento Rocha     V�rtice Ponta Negra      279 matr�culas   R$   158,656.71
+Maria Maia Pinheiro          V�rtice Tirol            227 matr�culas   R$   127,659.17
+Beatriz Santos Teixeira      V�rtice Recife           200 matr�culas   R$   117,906.40
+Helena Tavares Nascimento    V�rtice Jo�o Pessoa      166 matr�culas   R$   116,161.26
+L�via Moura Martins          V�rtice Tirol            215 matr�culas   R$   113,906.86
+Eduardo Silva Macedo         V�rtice Recife           188 matr�culas   R$   113,773.00
+Arthur Correia Teixeira      V�rtice Jo�o Pessoa      161 matr�culas   R$    96,432.45
+Fernanda Nascimento Costa    V�rtice Mossor�          135 matr�culas   R$    80,035.54
+Carolina Silva Martins       V�rtice Mossor�          131 matr�culas   R$    53,402.46
+
+=== Criteria C1 ===
+Filtros: (sem filtros)
+Total: 2100
+br.edu.bd2.academia.model.Matricula@72b7f032
+br.edu.bd2.academia.model.Matricula@7d0af4da
+br.edu.bd2.academia.model.Matricula@4041eaf8
+Filtros: unidade=V�rtice Recife status=ATIVA
+Total: 85
+br.edu.bd2.academia.model.Matricula@3423519
+br.edu.bd2.academia.model.Matricula@59306a06
+br.edu.bd2.academia.model.Matricula@5e8557e2
+Filtros: categoria=Premium periodicidade=ANUAL de=2025-01-01 ate=2025-12-31
+Total: 16
+br.edu.bd2.academia.model.Matricula@350c67
+br.edu.bd2.academia.model.Matricula@3b2f6ac4
+br.edu.bd2.academia.model.Matricula@45ff6b12
+Filtros: valor>=1500 aluno~silva
+Total: 5
+br.edu.bd2.academia.model.Matricula@23c3a803
+br.edu.bd2.academia.model.Matricula@7ae6ff62
+br.edu.bd2.academia.model.Matricula@423a86ab
+
+=== Criteria C2 ===
+B�sico       861 matr�culas, receita R$ 389423.29
+Premium      287 matr�culas, receita R$ 293274.23
+Plus         392 matr�culas, receita R$ 241852.63
+Corporativo  244 matr�culas, receita R$ 139068.06
+Estudante    202 matr�culas, receita R$ 75522.59
+
+=== Criteria C3 ===
+Bianca Ferreira Alves               (83) 96789-4401
+Cec�lia Diniz Souza                 (84) 93922-4031
+Daniel Maia Gomes                   (84) 96370-1778
+Laura Cavalcanti Farias             (84) 94463-9445
+Leonardo Ferreira Tavares           (84) 99865-6635
+Maria Queiroz Rodrigues             (84) 95303-6587
+Patr�cia Rodrigues Alves            (83) 94345-3081
+Raquel Lopes Ferreira               (84) 90383-1754
+Rodrigo Galv�o Tavares              (83) 97285-9617
+Dec 07, 2026 12:47:21 AM org.hibernate.engine.jdbc.connections.internal.DriverManagerConnectionProviderImpl stop
+INFO: HHH10001008: Cleaning up connection pool [jdbc:postgresql://localhost:5432/academia]

@@ -1,0 +1,19 @@
+# Evidencia: saida do Apriori
+# Gerado em: 2026-12-07 00:47:25
+# Comando: python mineracao/apriori.py
+
+Transações: 2100 | itens distintos: 19
+Parâmetros: suporte >= 2%, confiança >= 30%, lift >= 1.1
+Conjuntos frequentes: 138 | regras que levam a serviço: 45
+
+Top 10 regras por lift:
+  Serviço: Avaliação Física Mensal -> Categoria: Premium + Serviço: Personal Trainer  suporte=2.52%  confiança=48.6%  lift=9.20
+  Categoria: Premium + Serviço: Personal Trainer -> Serviço: Avaliação Física Mensal  suporte=2.52%  confiança=47.7%  lift=9.20
+  Serviço: Avaliação Física Mensal -> Serviço: Acompanhamento Nutricional + Serviço: Personal Trainer  suporte=3.24%  confiança=62.4%  lift=9.04
+  Serviço: Acompanhamento Nutricional + Serviço: Personal Trainer -> Serviço: Avaliação Física Mensal  suporte=3.24%  confiança=46.9%  lift=9.04
+  Serviço: Avaliação Física Mensal -> Serviço: Personal Trainer  suporte=5.19%  confiança=100.0%  lift=8.43
+  Categoria: Premium + Serviço: Avaliação Física Mensal -> Serviço: Personal Trainer  suporte=2.52%  confiança=100.0%  lift=8.43
+  Pacote: Musculação + Serviço: Avaliação Física Mensal -> Serviço: Personal Trainer  suporte=2.10%  confiança=100.0%  lift=8.43
+  Periodicidade: Mensal + Serviço: Avaliação Física Mensal -> Serviço: Personal Trainer  suporte=2.67%  confiança=100.0%  lift=8.43
+  Serviço: Acompanhamento Nutricional + Serviço: Avaliação Física Mensal -> Serviço: Personal Trainer  suporte=3.24%  confiança=100.0%  lift=8.43
+  Serviço: Personal Trainer -> Serviço: Avaliação Física Mensal  suporte=5.19%  confiança=43.8%  lift=8.43

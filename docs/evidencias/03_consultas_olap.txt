@@ -1,0 +1,194 @@
+# Evidencia: consultas OLAP
+# Gerado em: 2026-12-07 00:47:22
+# Comando: psql -f sql/olap/01_consultas_olap.sql
+
+SET
+== Roll-up 1: receita líquida por ano > trimestre > mês ==
+ ano  | trimestre | mes | matriculas | receita_liquida |       nivel        
+------+-----------+-----+------------+-----------------+--------------------
+ 2024 |         4 |  11 |         23 |        16633.14 | Mês
+ 2024 |         4 |  12 |         11 |        12300.55 | Mês
+ 2024 |         4 |     |         34 |        28933.69 | Total do trimestre
+ 2024 |           |     |         34 |        28933.69 | Total do ano
+ 2025 |         1 |   1 |         56 |        36782.47 | Mês
+ 2025 |         1 |   2 |         60 |        33345.04 | Mês
+ 2025 |         1 |   3 |         58 |        32934.60 | Mês
+ 2025 |         1 |     |        174 |       103062.11 | Total do trimestre
+ 2025 |         2 |   4 |         69 |        36224.63 | Mês
+ 2025 |         2 |   5 |         63 |        32346.34 | Mês
+ 2025 |         2 |   6 |         74 |        37194.59 | Mês
+ 2025 |         2 |     |        206 |       105765.56 | Total do trimestre
+ 2025 |         3 |   7 |         81 |        51222.94 | Mês
+ 2025 |         3 |   8 |         81 |        35294.33 | Mês
+ 2025 |         3 |   9 |         76 |        42738.92 | Mês
+ 2025 |         3 |     |        238 |       129256.19 | Total do trimestre
+ 2025 |         4 |  10 |         79 |        41490.94 | Mês
+ 2025 |         4 |  11 |         76 |        33527.23 | Mês
+ 2025 |         4 |  12 |         42 |        22294.89 | Mês
+ 2025 |         4 |     |        197 |        97313.06 | Total do trimestre
+ 2025 |           |     |        815 |       435396.92 | Total do ano
+ 2026 |         1 |   1 |        129 |        82707.76 | Mês
+ 2026 |         1 |   2 |        123 |        80808.69 | Mês
+ 2026 |         1 |   3 |        114 |        56878.72 | Mês
+ 2026 |         1 |     |        366 |       220395.17 | Total do trimestre
+ 2026 |         2 |   4 |        143 |        84183.07 | Mês
+ 2026 |         2 |   5 |        124 |        76855.71 | Mês
+ 2026 |         2 |   6 |        101 |        49128.96 | Mês
+ 2026 |         2 |     |        368 |       210167.74 | Total do trimestre
+ 2026 |         3 |   7 |        127 |        72620.82 | Mês
+ 2026 |         3 |   8 |        133 |        85464.25 | Mês
+ 2026 |         3 |   9 |        111 |        61532.01 | Mês
+ 2026 |         3 |     |        371 |       219617.08 | Total do trimestre
+ 2026 |         4 |  10 |        104 |        75179.52 | Mês
+ 2026 |         4 |  11 |         42 |        18832.72 | Mês
+ 2026 |         4 |     |        146 |        94012.24 | Total do trimestre
+ 2026 |           |     |       1251 |       744192.23 | Total do ano
+      |           |     |       2100 |      1208522.84 | Total geral
+(38 rows)
+
+== Roll-up 2: matrículas e receita por UF > cidade > unidade ==
+  uf   |   cidade    |       unidade       | matriculas | receita_liquida | pct_matriculas | pct_receita 
+-------+-------------+---------------------+------------+-----------------+----------------+-------------
+ PB    | João Pessoa | Vértice João Pessoa |        347 |       231918.40 |           16.5 |        19.2
+ PB    | João Pessoa | (todas)             |        347 |       231918.40 |           16.5 |        19.2
+ PB    | (todas)     | (todas)             |        347 |       231918.40 |           16.5 |        19.2
+ PE    | Recife      | Vértice Recife      |        405 |       237941.73 |           19.3 |        19.7
+ PE    | Recife      | (todas)             |        405 |       237941.73 |           19.3 |        19.7
+ PE    | (todas)     | (todas)             |        405 |       237941.73 |           19.3 |        19.7
+ RN    | Mossoró     | Vértice Mossoró     |        277 |       142546.57 |           13.2 |        11.8
+ RN    | Mossoró     | (todas)             |        277 |       142546.57 |           13.2 |        11.8
+ RN    | Natal       | Vértice Ponta Negra |        598 |       341526.55 |           28.5 |        28.3
+ RN    | Natal       | Vértice Tirol       |        473 |       254589.59 |           22.5 |        21.1
+ RN    | Natal       | (todas)             |       1071 |       596116.14 |           51.0 |        49.3
+ RN    | (todas)     | (todas)             |       1348 |       738662.71 |           64.2 |        61.1
+ Total | (todas)     | (todas)             |       2100 |      1208522.84 |          100.0 |       100.0
+(13 rows)
+
+== Drill-down 1a: receita por ano (nível de partida) ==
+ ano  | matriculas | receita_liquida 
+------+------------+-----------------
+ 2024 |         34 |        28933.69
+ 2025 |        815 |       435396.92
+ 2026 |       1251 |       744192.23
+(3 rows)
+
+== Drill-down 1b: meses de 2025 ==
+ mes | nome_mes  | matriculas | receita_liquida | posicao_receita 
+-----+-----------+------------+-----------------+-----------------
+   1 | Janeiro   |         56 |        36782.47 |               5
+   2 | Fevereiro |         60 |        33345.04 |               9
+   3 | Março     |         58 |        32934.60 |              10
+   4 | Abril     |         69 |        36224.63 |               6
+   5 | Maio      |         63 |        32346.34 |              11
+   6 | Junho     |         74 |        37194.59 |               4
+   7 | Julho     |         81 |        51222.94 |               1
+   8 | Agosto    |         81 |        35294.33 |               7
+   9 | Setembro  |         76 |        42738.92 |               2
+  10 | Outubro   |         79 |        41490.94 |               3
+  11 | Novembro  |         76 |        33527.23 |               8
+  12 | Dezembro  |         42 |        22294.89 |              12
+(12 rows)
+
+== Drill-down 2a: receita e ticket médio por categoria (nível de partida) ==
+  categoria  | matriculas | pct_matriculas | receita_liquida | pct_receita | ticket_medio 
+-------------+------------+----------------+-----------------+-------------+--------------
+ Básico      |        904 |           43.0 |       404046.19 |        33.4 |       446.95
+ Premium     |        303 |           14.4 |       311914.26 |        25.8 |      1029.42
+ Plus        |        418 |           19.9 |       256848.04 |        21.3 |       614.47
+ Corporativo |        260 |           12.4 |       150804.64 |        12.5 |       580.02
+ Estudante   |        215 |           10.2 |        84909.71 |         7.0 |       394.93
+(5 rows)
+
+== Drill-down 2b: categoria Premium aberta por pacote e periodicidade ==
+         pacote         | periodicidade | matriculas | receita_liquida | ticket_medio 
+------------------------+---------------+------------+-----------------+--------------
+ Aquático               | MENSAL        |         17 |         5031.84 |       295.99
+ Aquático               | TRIMESTRAL    |          4 |         3079.58 |       769.90
+ Aquático               | SEMESTRAL     |          3 |         3195.99 |      1065.33
+ Aquático               | ANUAL         |         10 |        40109.52 |      4010.95
+ Lutas                  | MENSAL        |          6 |         1898.25 |       316.38
+ Lutas                  | TRIMESTRAL    |          5 |         3900.14 |       780.03
+ Lutas                  | SEMESTRAL     |          6 |        12221.16 |      2036.86
+ Lutas                  | ANUAL         |         11 |        28867.32 |      2624.30
+ Musculação             | MENSAL        |         76 |        20274.22 |       266.77
+ Musculação             | TRIMESTRAL    |         26 |        15363.45 |       590.90
+ Musculação             | SEMESTRAL     |         25 |        45067.86 |      1802.71
+ Musculação             | ANUAL         |         12 |        36805.80 |      3067.15
+ Musculação + Funcional | MENSAL        |         39 |        13678.09 |       350.72
+ Musculação + Funcional | TRIMESTRAL    |         11 |        10327.87 |       938.90
+ Musculação + Funcional | SEMESTRAL     |          7 |         9034.38 |      1290.63
+ Musculação + Funcional | ANUAL         |          7 |        20222.46 |      2888.92
+ Total                  | MENSAL        |         26 |        11340.49 |       436.17
+ Total                  | TRIMESTRAL    |          4 |         4297.78 |      1074.45
+ Total                  | SEMESTRAL     |          3 |         5866.98 |      1955.66
+ Total                  | ANUAL         |          5 |        21331.08 |      4266.22
+(20 rows)
+
+== Slice 1: ano = 2025, por unidade ==
+       unidade       | matriculas | receita_liquida | ticket_medio 
+---------------------+------------+-----------------+--------------
+ Vértice Ponta Negra |        217 |       121514.07 |       559.97
+ Vértice João Pessoa |        132 |        91801.60 |       695.47
+ Vértice Tirol       |        211 |        90235.10 |       427.65
+ Vértice Recife      |        163 |        82983.54 |       509.10
+ Vértice Mossoró     |         92 |        48862.61 |       531.12
+(5 rows)
+
+== Slice 2: status = CANCELADA, por categoria ==
+  categoria  | cancelamentos | pct_do_total | receita_perdida 
+-------------+---------------+--------------+-----------------
+ Básico      |            43 |          2.0 |        14622.90
+ Corporativo |            16 |          0.8 |        11736.58
+ Estudante   |            13 |          0.6 |         9387.12
+ Plus        |            26 |          1.2 |        14995.41
+ Premium     |            16 |          0.8 |        18640.03
+ Total       |           114 |          5.4 |        69382.04
+(6 rows)
+
+== Dice 1: UF em (RN, PB) x categoria em (Plus, Premium) x 1º semestre ==
+ ano  | uf | categoria | matriculas | receita_liquida 
+------+----+-----------+------------+-----------------
+ 2025 | PB | Plus      |         13 |         9460.24
+ 2026 | PB | Plus      |         13 |         5677.78
+ 2025 | PB | Premium   |          8 |         5065.73
+ 2026 | PB | Premium   |         20 |        25739.91
+ 2025 | RN | Plus      |         55 |        30741.88
+ 2026 | RN | Plus      |        105 |        65799.96
+ 2025 | RN | Premium   |         38 |        44374.38
+ 2026 | RN | Premium   |         67 |        69551.08
+(8 rows)
+
+== Dice 2: alunos de 18 a 34 anos x planos semestral/anual x a partir de 2025 ==
+ faixa_etaria | periodicidade | ano  | matriculas | receita_liquida 
+--------------+---------------+------+------------+-----------------
+ 18 a 24      | ANUAL         | 2025 |         18 |        36457.20
+ 18 a 24      | ANUAL         | 2026 |         38 |        71094.72
+ 18 a 24      | SEMESTRAL     | 2025 |         22 |        20149.38
+ 18 a 24      | SEMESTRAL     | 2026 |         30 |        24106.74
+ 25 a 34      | ANUAL         | 2025 |         39 |        70177.02
+ 25 a 34      | ANUAL         | 2026 |         59 |       101263.26
+ 25 a 34      | SEMESTRAL     | 2025 |         37 |        30445.11
+ 25 a 34      | SEMESTRAL     | 2026 |         63 |        57666.72
+(8 rows)
+
+== Pivot 1: receita por unidade (linhas) x ano (colunas) ==
+       unidade       |  2024   |   2025    |   2026    |   total   | crescimento_2026_pct 
+---------------------+---------+-----------+-----------+-----------+----------------------
+ Vértice Ponta Negra | 6905.19 | 121514.07 | 213107.29 | 341526.55 |                 75.4
+ Vértice Tirol       | 9603.17 |  90235.10 | 154751.32 | 254589.59 |                 71.5
+ Vértice Recife      | 4466.53 |  82983.54 | 150491.66 | 237941.73 |                 81.4
+ Vértice João Pessoa | 6066.73 |  91801.60 | 134050.07 | 231918.40 |                 46.0
+ Vértice Mossoró     | 1892.07 |  48862.61 |  91791.89 | 142546.57 |                 87.9
+(5 rows)
+
+== Pivot 2: matrículas por categoria (linhas) x periodicidade (colunas), com CUBE ==
+  categoria  | mensal | trimestral | semestral | anual | total 
+-------------+--------+------------+-----------+-------+-------
+ Básico      |    442 |        202 |       146 |   114 |   904
+ Corporativo |      0 |        192 |        37 |    31 |   260
+ Estudante   |    126 |         40 |        21 |    28 |   215
+ Plus        |    214 |         81 |        51 |    72 |   418
+ Premium     |    164 |         50 |        44 |    45 |   303
+ Total       |    946 |        565 |       299 |   290 |  2100
+(6 rows)
+
