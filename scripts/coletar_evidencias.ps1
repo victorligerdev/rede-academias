@@ -38,7 +38,7 @@ function Executar([string]$exe, [string[]]$argumentos) {
 
 function Psql([string[]]$extra) {
     $base = @("-X", "-h", $Servidor, "-p", [string]$Porta, "-U", $Usuario, "-d", $Banco, "-v", "ON_ERROR_STOP=1")
-    return Executar "psql" ($base + $extra)
+    return Executar "psql.exe" ($base + $extra)
 }
 
 function Salvar([string]$arquivo, [string]$titulo, [string]$comando, [string[]]$linhas) {
